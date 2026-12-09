@@ -25,6 +25,8 @@ export const site = {
   innrowId: 'maisonclaire',
   bookingEngine: { name: 'InnRow', url: 'https://innrow.com/' }, // request form only: InnRow takes no payments
   grievanceHours: 48,
+  payee: 'Padikkara Chandraprabha Praveen', // name on the bank account and UPI ID guests pay
+  advance: '50%',
   jurisdiction: 'Wayanad, Kerala',
 
   // ---- Confirmed from listings and photos ----

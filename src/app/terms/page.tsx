@@ -21,6 +21,17 @@ export default function Page() {
             <h2>Prices and payment</h2>
             <p>The price shown in the booking window is for the whole villa for the dates and number of guests you choose. When we confirm your request, we tell you the total, any advance and how to pay us directly. Those terms form part of your booking.</p>
             <p>{site.name} is not registered for GST, so no GST is charged on direct bookings.</p>
+            <h2 id="payment">How payment works</h2>
+            <p>Booking requests on this website go through {site.bookingEngine.name}, our booking form. {site.bookingEngine.name} does not take any payment. When we confirm your dates, we send you a written confirmation by email or WhatsApp with your dates, number of guests, the total for the whole villa and the advance due.</p>
+            <ul>
+              <li><b>Advance:</b> {site.advance} of the total, to hold your dates.</li>
+              <li><b>Balance:</b> the remaining {site.advance}, paid at check-in.</li>
+              <li><b>How you can pay:</b> UPI, bank transfer (NEFT or IMPS) or a secure online payment link. The balance can also be paid in cash at check-in.</li>
+              <li><b>Who you pay:</b> only an account in the name of <b>{site.payee}</b>, the owner of the villa. Your UPI or bank app shows this name before you pay. Please check it.</li>
+              <li><b>Receipt:</b> we send a receipt for every payment, advance and balance.</li>
+            </ul>
+            <p><b>Stay safe:</b> we only contact you from {site.phoneDisplay} or {site.email}. We will never ask you to pay a different name, a third-party account, a wallet or a gift card, or to pay in a hurry to hold a discount. If anyone does, do not pay, and call us on {site.phoneDisplay}.</p>
+            <p>If you prefer to book with platform protection, you can also book Maison Claire on <a href={site.listings.Airbnb} target="_blank" rel="noopener">Airbnb</a> or <a href={site.listings['Booking.com']} target="_blank" rel="noopener">Booking.com</a>.</p>
             <h2>Cancellation</h2>
             <ul>
               <li><b>Regular dates:</b> cancel at least 3 days before check-in for a full refund. Cancellations made less than 3 days before check-in are not refunded.</li>

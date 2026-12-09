@@ -37,6 +37,7 @@ export default function Page() {
               <div className="trust">
                 <div><b>Rated {site.ratings.google.score.toFixed(1)} on Google </b><span>{site.ratings.google.count} reviews, plus {site.ratings.airbnb.score} on Airbnb and {site.ratings.expedia.score}/10 on Expedia ({site.ratings.expedia.count} {site.ratings.expedia.note}), as of {site.ratings.asOf}. <a href="/reviews/">Read them</a></span></div>
                 {site.phone && <div><b>Questions before you book?</b><span>Call <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>{site.email ? <> or <a href={`mailto:${site.email}`}>email us</a></> : null}.</span></div>}
+                <div><b>How payment works</b><span>After we confirm your dates in writing, you pay a {site.advance} advance by UPI, bank transfer or a secure payment link, and the balance at check-in. Payments go only to an account in the name of {site.payee}, and we send a receipt for each one. InnRow, our booking form, never takes payments. <a href="/terms/#payment">Details</a>.</span></div>
                 <div><b>No surprises</b><span>Nothing is charged when you send a request. We confirm the total and the cancellation terms before you pay. <a href="/terms/">Booking terms</a>.</span></div>
               </div>
               <ol className="ledger steps">
