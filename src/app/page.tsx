@@ -94,7 +94,7 @@ export default function Home() {
         </section>
 
         <InShort>
-          <p>Maison Claire is an entire villa for rent in Wayanad, let to one group at a time: a private villa in Meppadi, Wayanad, with its own pool, kitchen and three lounges. It is an exclusive holiday villa in the way that matters: nobody else stays while you are here. If you want a peaceful villa stay in Wayanad rather than a hotel corridor, this holiday villa near Meppadi, Wayanad is booked direct here.</p>
+          <p>Maison Claire is an entire villa for rent in Meppadi, Wayanad, let to one group at a time. You get the pool, the kitchen and all three lounges to yourselves, and nobody else stays while you are here. It suits families and friends who want a quiet house in the hills rather than a hotel corridor.</p>
         </InShort>
 
         {/* 02 INSIDE */}

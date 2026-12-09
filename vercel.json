@@ -57,6 +57,51 @@
       "source": "/pool/",
       "destination": "/private-pool/",
       "permanent": true
+    },
+    {
+      "source": "/wayanad/entire-villa/",
+      "destination": "/the-villa/",
+      "permanent": true
+    },
+    {
+      "source": "/private-pool/wayanad/",
+      "destination": "/private-pool/",
+      "permanent": true
+    },
+    {
+      "source": "/family-villa/wayanad/",
+      "destination": "/family-holiday-villa-wayanad/",
+      "permanent": true
+    },
+    {
+      "source": "/12-guests/wayanad/",
+      "destination": "/villa-for-12-guests-wayanad/",
+      "permanent": true
+    },
+    {
+      "source": "/bangalore/to-wayanad/",
+      "destination": "/bangalore-to-wayanad/",
+      "permanent": true
+    },
+    {
+      "source": "/family-villa/",
+      "destination": "/family-holiday-villa-wayanad/",
+      "permanent": true
+    },
+    {
+      "source": "/12-guests/",
+      "destination": "/villa-for-12-guests-wayanad/",
+      "permanent": true
+    },
+    {
+      "source": "/wayanad/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/bangalore/",
+      "destination": "/bangalore-to-wayanad/",
+      "permanent": true
     }
   ],
   "headers": [

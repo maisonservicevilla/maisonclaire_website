@@ -5,7 +5,7 @@ import { Crumbs, NextChapter } from '@/components/Bits';
 import { BookingBand, TitleBlock, BookButton } from '@/components/Sections';
 
 export const metadata = meta('/reviews/', 'Maison Claire Villa Wayanad Reviews | Guest Ratings',
-  `Guest ratings for Maison Claire Villa, Meppadi: ${site.ratings.google.score.toFixed(1)}/5 on Google from ${site.ratings.google.count} reviews, ${site.ratings.airbnb.score}/5 on Airbnb and ${site.ratings.expedia.score}/10 on Expedia. Read them on each site.`);
+  `Guest ratings for Maison Claire Villa, Meppadi: ${site.ratings.google.score.toFixed(1)}/5 on Google from ${site.ratings.google.count} reviews, ${site.ratings.airbnb.score}/5 on Airbnb and ${site.ratings.expedia.score}/10 on Expedia. As of ${site.ratings.asOf}.`);
 
 export default function Page() {
   const r = site.ratings;
@@ -26,7 +26,7 @@ export default function Page() {
               <div key={name} className="score">
                 <p className="cap cap--pool">{name}</p>
                 <p className="serif score__n">{score}<span> / {of}</span></p>
-                <p className="small">{n} reviews, as of {r.asOf}</p>
+                <p className="small">{n} {name === 'Expedia' ? r.expedia.note : 'reviews'}, as of {r.asOf}</p>
                 {url && <a className="textlink" href={url} target="_blank" rel="noopener">Read them on {name}<span className="sr-only"> (opens in a new tab)</span></a>}
               </div>
             ))}

@@ -54,7 +54,7 @@ export default function Page() {
         </section>
 
         <InShort>
-          <p>A 4 bedroom villa for rent in Meppadi, Wayanad, with a private pool, a full kitchen and a dining table for eight. It is a spacious villa for large families, and a four bedroom villa for family and friends who want a private holiday home with pool rather than hotel rooms.</p>
+          <p>A 4 bedroom villa for rent in Meppadi, Wayanad, with a private pool, a full kitchen and a dining table for eight. It gives a large family, or a group of friends, a whole house to themselves instead of a row of hotel rooms.</p>
         </InShort>
 
         <section className="section band-mist">
@@ -77,7 +77,6 @@ export default function Page() {
             <div className="c-8-5 stack">
               <p className="cap cap--pool">Good to know</p>
               <p className="body">Check-out is by {site.checkOut}{site.checkIn ? `, check-in from ${site.checkIn}` : ''}. Every guest needs a photo ID, and the main guest must be 18 or over. <a href="/house-rules/">Read the house rules</a>.</p>
-              <p className="body">Kerala registration number {site.registrationNo}.</p>
             </div>
           </div>
         </section>

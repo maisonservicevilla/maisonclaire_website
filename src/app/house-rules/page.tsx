@@ -34,7 +34,7 @@ export default function Page() {
               </li>
             ))}
           </ol>
-          <p className="small" style={{ marginTop: 24 }}>Kerala registration number {site.registrationNo}. <a href="/terms/">Booking terms</a>.</p>
+          <p className="small" style={{ marginTop: 24 }}><a href="/terms/">Booking terms</a>.</p>
         </section>
         <BookingBand />
         <NextChapter href="/contact/" title="Contact" img="exterior-day" />

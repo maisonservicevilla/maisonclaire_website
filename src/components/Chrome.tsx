@@ -90,8 +90,8 @@ export function Footer() {
           </div>
         </div>
         <div className="ftr__base">
-          <span>{site.name} · {site.fullAddress ? `${site.fullAddress}, ` : ''}{site.locality}, {site.district}, {site.state} {site.postalCode}, India{site.phone ? ` · ${site.phoneDisplay}` : ''}</span>
-          <span>Registration no. {site.registrationNo} · © {new Date().getFullYear()}</span>
+          <span>{site.name} · Operated by {site.operator} · {site.fullAddress ? `${site.fullAddress}, ` : ''}{site.locality}, {site.district}, {site.state} {site.postalCode}{site.phone ? ` · ${site.phoneDisplay}` : ''}{site.email ? <> · <a href={`mailto:${site.email}`}>{site.email}</a></> : null}</span>
+          <span>Bookings through <a href={site.bookingEngine.url} rel="noopener" target="_blank">{site.bookingEngine.name}</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Booking terms</a> · © {new Date().getFullYear()}</span>
         </div>
       </div>
     </footer>

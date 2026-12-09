@@ -30,12 +30,12 @@ export default function Page() {
             </div>
             <div className="c-7-6 book__form">
               <h2 className="cap cap--pool" style={{ marginBottom: 12 }}>Live availability</h2>
-              <p className="trust-line"><span><b>★ {site.ratings.google.score.toFixed(1)}</b> Google</span><span><b>{site.ratings.airbnb.score}</b> Airbnb</span><span><b>{site.ratings.expedia.score}/10</b> Expedia</span><span>Kerala reg. {site.registrationNo}</span></p>
+              <p className="trust-line"><span><b>★ {site.ratings.google.score.toFixed(1)}</b> Google</span><span><b>{site.ratings.airbnb.score}</b> Airbnb</span><span><b>{site.ratings.expedia.score}/10</b> Expedia</span><span>as of {site.ratings.asOf}</span></p>
               <BookingMount mode="inline" title="Booking form with live availability" />
             </div>
             <div className="c-1-5 book__more" style={{ display: 'grid', gap: 28 }}>
               <div className="trust">
-                <div><b>Rated {site.ratings.google.score.toFixed(1)} on Google </b><span>{site.ratings.google.count} reviews, plus {site.ratings.airbnb.score} on Airbnb and {site.ratings.expedia.score}/10 on Expedia, as of {site.ratings.asOf}. <a href="/reviews/">Read them</a></span></div>
+                <div><b>Rated {site.ratings.google.score.toFixed(1)} on Google </b><span>{site.ratings.google.count} reviews, plus {site.ratings.airbnb.score} on Airbnb and {site.ratings.expedia.score}/10 on Expedia ({site.ratings.expedia.count} {site.ratings.expedia.note}), as of {site.ratings.asOf}. <a href="/reviews/">Read them</a></span></div>
                 {site.phone && <div><b>Questions before you book?</b><span>Call <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>{site.email ? <> or <a href={`mailto:${site.email}`}>email us</a></> : null}.</span></div>}
                 <div><b>No surprises</b><span>The total, with any taxes, and the cancellation terms are shown before you pay.</span></div>
               </div>
@@ -50,7 +50,7 @@ export default function Page() {
         </section>
 
         <InShort>
-          <p>You pay one price for the whole villa, not per room, for up to 12 guests. When you book a 4 bedroom villa in Wayanad here, your request goes straight to the owners.</p>
+          <p>You pay one price for the whole villa, not per room, for up to 12 guests. Your request goes straight to the owner, who confirms it with you.</p>
         </InShort>
 
         <section className="band-dark section--tight">

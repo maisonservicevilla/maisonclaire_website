@@ -16,10 +16,14 @@ export const site = {
   district: 'Wayanad',
   state: 'Kerala',
   country: 'IN',
-  registrationNo: 'BFIF01-G120408-00099-2025',
+  // The person who owns and runs the villa, exactly as on the Google Ads advertiser verification.
+  operator: 'Padikkara Chandraprabha Praveen',
+  // Kerala registration: hidden until a copy of the certificate can be linked.
+  registrationNo: null as string | null,
 
   // Booking engine (Innrow). Every booking goes through it.
   innrowId: 'maisonclaire',
+  bookingEngine: { name: 'InnRow', url: 'https://innrow.com/' },
 
   // ---- Confirmed from listings and photos ----
   bedrooms: 4,
@@ -55,13 +59,13 @@ export const site = {
   phone: '+918006001367' as string | null, // Google Business Profile + Instagram
   phoneDisplay: '+91 80060 01367',
   whatsapp: '+918006001367' as string | null, // confirmed by owner: same as phone
-  email: 'maisonservicevilla@gmail.com' as string | null, // published on the villa's Instagram
+  email: 'stay@maisonclaire.in' as string | null, // forwards to the owner's mailbox
 
   ratings: {
-    asOf: 'October 2026',
+    asOf: 'December 2026',
     airbnb: { score: 4.61, outOf: 5, count: 23, sub: { Cleanliness: 4.6, Accuracy: 4.7, 'Check-in': 4.7, Communication: 4.7, Location: 4.6, Value: 4.5 } },
-    expedia: { score: 9.4, outOf: 10, count: 20 },
-    google: { score: 5.0, outOf: 5, count: 22 },
+    expedia: { score: 9.4, outOf: 10, count: 20, note: 'external reviews' },
+    google: { score: 5.0, outOf: 5, count: 27 },
   },
 
   listings: {

@@ -34,17 +34,25 @@ export function ContactLinks({ compact = false }: { compact?: boolean }) {
   );
 }
 
+/** Shown under every booking widget: the booking form is run by InnRow, our booking system. */
+export function PoweredBy() {
+  return <p className="small bk-by">Booking powered by <a href={site.bookingEngine.url} target="_blank" rel="noopener">{site.bookingEngine.name}<span className="sr-only"> (opens in a new tab)</span></a>. Your contract is with {site.name}; <a href="/privacy/">see how your details are used</a>.</p>;
+}
+
 export function BookingMount({ mode, title }: { mode: 'search' | 'inline'; title?: string }) {
   return (
+    <>
     <div className={mode === 'inline' ? 'bk-inline' : 'bk-search'} data-innrow-mount={mode} aria-label={title || 'Check availability and book'} role="region">
       <div className="bk-fallback">
         {mode === 'inline'
           ? <p className="bk-fallback__msg"><span className="bk-wait">Loading live dates…</span><span className="bk-fail">The booking window could not load. Message, call or email us with your dates and group size, and we will reply with availability and the price.</span></p>
           : <a href="/rates-booking/" className="btn btn--dark" data-innrow-open={site.innrowId}>Check dates and book</a>}
-        {mode === 'search' && <span className="small">Live availability opens in a secure booking window.</span>}
+        {mode === 'search' && <span className="small">Check dates and book through our booking system, InnRow.</span>}
         {mode === 'inline' && <ContactLinks />}
       </div>
     </div>
+    <PoweredBy />
+    </>
   );
 }
 

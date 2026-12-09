@@ -49,8 +49,9 @@ export function lodgingSchema() {
     numberOfRooms: s.bedrooms,
     ...(s.pets ? { petsAllowed: s.petsAllowed } : {}),
     containsPlace: { '@type': 'Accommodation', additionalType: 'EntirePlace', numberOfBedrooms: s.bedrooms, numberOfBathroomsTotal: s.bathrooms, occupancy: { '@type': 'QuantitativeValue', value: s.maxGuests }, bed: { '@type': 'BedDetails', numberOfBeds: s.bedrooms, typeOfBed: 'King' }, amenityFeature: amenities.map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })) },
-    identifier: s.registrationNo, // Google needs a plain text ID; this is the Kerala registration number
-    additionalProperty: { '@type': 'PropertyValue', name: 'Kerala property registration number', value: s.registrationNo },
+    identifier: 'maisonclaire-meppadi', // Google needs a plain text ID for vacation rentals
+    founder: { '@type': 'Person', name: s.operator },
+    ...(s.registrationNo ? { additionalProperty: { '@type': 'PropertyValue', name: 'Kerala property registration number', value: s.registrationNo } } : {}),
     sameAs: [...Object.values(s.listings), s.instagram, ...(s.mapUrl ? [s.mapUrl] : [])],
     potentialAction: { '@type': 'ReserveAction', target: SITE_URL + '/rates-booking/' },
   };

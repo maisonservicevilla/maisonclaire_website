@@ -25,7 +25,7 @@ const groups: { title: string; items: QA[] }[] = [
     T('What time is check-in and check-out?', `Check-out is by ${site.checkOut}.${site.checkIn ? ` Check-in is from ${site.checkIn}.` : ' We confirm the check-in time with your booking.'} Check-in is self check-in with a door keypad.`),
     T('What ID do we need?', 'Every guest needs a photo ID: passport, Aadhaar, driving licence or another government ID. The main guest must be 18 or older.'),
     T('Can we bring a pet?', (site.pets && 'No. ' + site.pets) ||'Please ask us before booking if you would like to bring a pet.'),
-    T('Is Maison Claire a registered property?', `Yes. Its Kerala registration number is ${site.registrationNo}.`),
+    T('Who runs Maison Claire?', `Maison Claire Service Villa is owned and run by ${site.operator}. Bookings on this website go through our booking system, InnRow.`),
   ] },
   { title: 'Getting here and around', items: [
     T('Where is Maison Claire?', `In the hills around ${site.locality}, in south Wayanad, Kerala. Meppadi is about 12 km from Kalpetta.`, <p>In the hills around {site.locality}, in south Wayanad, Kerala. Meppadi is about 12 km from Kalpetta. <a href="/location/">Location and directions</a>.</p>),

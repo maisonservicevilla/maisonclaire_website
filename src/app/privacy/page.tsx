@@ -4,24 +4,42 @@ import { Header } from '@/components/Chrome';
 import { Crumbs } from '@/components/Bits';
 import { TitleBlock } from '@/components/Sections';
 
-export const metadata = meta('/privacy/', 'Privacy Policy | Maison Claire Service Villa', 'How Maison Claire Service Villa handles your information on this website and in the booking window.', { noindex: true });
+export const metadata = meta('/privacy/', 'Privacy Policy | Maison Claire Service Villa', 'How Maison Claire Service Villa and the services it uses handle your information when you visit this website or book a stay.', { noindex: true });
+
+const eng = site.bookingEngine;
 
 export default function Page() {
   return (
     <>
       <Header />
       <main id="main">
-        <TitleBlock crumbs={<Crumbs items={[['/privacy/', 'Privacy']]} />} title="Privacy" intro={<p>Last updated 27 October 2026.</p>} />
+        <TitleBlock crumbs={<Crumbs items={[['/privacy/', 'Privacy']]} />} title="Privacy" intro={<p>Last updated 9 December 2026.</p>} />
         <section className="wrap" style={{ paddingBottom: 'var(--space)' }}>
           <div className="prose">
-            <h2>What this website collects</h2>
-            <p>This website itself does not ask for your name, phone number or email, and it does not set advertising cookies. Pages are plain files served by our hosting provider, which keeps standard technical logs (such as IP address and browser type) to run and protect the service.</p>
-            <h2>The booking window</h2>
-            <p>Bookings and booking requests are handled by Innrow, our booking system. When you open the booking window and enter your details, they go to Innrow and to us so we can manage your stay. Innrow's own privacy terms apply to that information.</p>
-            <h2>Analytics</h2>
-            <p>If we add website analytics in future, we will list the provider here and use it only to understand which pages are useful, not to sell or share your data.</p>
+            <h2>Who we are</h2>
+            <p>This website belongs to {site.name}, {site.fullAddress ? `${site.fullAddress}, ` : ''}{site.locality}, {site.district}, {site.state} {site.postalCode}, India. The villa is owned and run by {site.operator}, who decides how guest information is used. Contact: {site.phoneDisplay}{site.email ? <> or <a href={`mailto:${site.email}`}>{site.email}</a></> : null}.</p>
+
+            <h2>Booking: {eng.name}</h2>
+            <p>The booking form on this website is provided by <a href={eng.url} target="_blank" rel="noopener">{eng.name}</a>, our booking system. It runs inside the page from {eng.name}&apos;s own servers (app.innrow.com).</p>
+            <p>When you check dates or send a booking request, {eng.name} collects the dates, the number of guests, your name, phone number and email, any message you write and, where you pay online, your payment details. {eng.name} stores this for us and handles the payment; we use it to confirm and manage your stay, and to contact you about it.</p>
+
+            <h2>When you message or call us</h2>
+            <p>If you WhatsApp, call or email us, we see your number or address and what you send. WhatsApp messages are carried by WhatsApp (Meta), under WhatsApp&apos;s own privacy terms. We use these messages only to answer you and arrange your stay.</p>
+
+            <h2>At the villa</h2>
+            <p>Indian law requires us to record a photo ID for every guest. We keep these records only as long as the law requires.</p>
+
+            <h2>Website visits and analytics</h2>
+            <p>We use Google Tag Manager and Google Analytics to see which pages are useful and how many visitors contact us or start a booking. They set cookies and receive technical details such as your approximate location, device and browser, and the pages you view. If you arrive from one of our Google ads, Google may also record that the visit came from the ad. We do not sell your information or use it for anything else. You can block these cookies in your browser, or use Google&apos;s <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">opt-out add-on</a>.</p>
+
+            <h2>Hosting and security</h2>
+            <p>The website is hosted by Vercel and delivered through Cloudflare, which keep standard technical logs (such as IP address and browser type) to run and protect the service. Email to {site.email || 'our domain'} is forwarded through Cloudflare to our mailbox.</p>
+
+            <h2>Who else sees your information</h2>
+            <p>Only the services named above, and only to do their part. If you book through Airbnb, Booking.com, MakeMyTrip, Expedia or another platform, that platform collects your details under its own privacy policy and shares with us what we need for your stay.</p>
+
             <h2>Your choices</h2>
-            <p>You can ask us what information we hold about your booking and ask us to correct or delete it, unless the law requires us to keep it (for example, guest ID records). Contact us through the booking window{site.email ? <> or at <a href={`mailto:${site.email}`}>{site.email}</a></> : null}.</p>
+            <p>You can ask us what information we hold about you, and ask us to correct or delete it, unless the law requires us to keep it. Write to {site.email ? <a href={`mailto:${site.email}`}>{site.email}</a> : 'us'} or WhatsApp {site.phoneDisplay}.</p>
           </div>
         </section>
       </main>

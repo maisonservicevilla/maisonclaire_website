@@ -5,3 +5,13 @@
 /photos /gallery/ 301
 /rooms /bedrooms/ 301
 /pool /private-pool/ 301
+# Google Ads display paths
+/wayanad/entire-villa /the-villa/ 301
+/private-pool/wayanad /private-pool/ 301
+/family-villa/wayanad /family-holiday-villa-wayanad/ 301
+/12-guests/wayanad /villa-for-12-guests-wayanad/ 301
+/bangalore/to-wayanad /bangalore-to-wayanad/ 301
+/family-villa /family-holiday-villa-wayanad/ 301
+/12-guests /villa-for-12-guests-wayanad/ 301
+/wayanad / 301
+/bangalore /bangalore-to-wayanad/ 301
