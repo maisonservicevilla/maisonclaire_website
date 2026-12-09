@@ -25,6 +25,7 @@ const groups: { title: string; items: QA[] }[] = [
     T('What time is check-in and check-out?', `Check-out is by ${site.checkOut}.${site.checkIn ? ` Check-in is from ${site.checkIn}.` : ' We confirm the check-in time with your booking.'} Check-in is self check-in with a door keypad.`),
     T('What ID do we need?', 'Every guest needs a photo ID: passport, Aadhaar, driving licence or another government ID. The main guest must be 18 or older.'),
     T('Can we bring a pet?', (site.pets && 'No. ' + site.pets) ||'Please ask us before booking if you would like to bring a pet.'),
+    T('What is the cancellation policy?', 'On regular dates, cancel at least 3 days before check-in for a full refund; later cancellations are not refunded. Christmas, New Year and other special dates are non-refundable, and we tell you if your dates are special dates when we confirm your request.', <p>On regular dates, cancel at least 3 days before check-in for a full refund; later cancellations are not refunded. Christmas, New Year and other special dates are non-refundable, and we tell you if your dates are special dates when we confirm your request. <a href="/terms/">Booking terms</a>.</p>),
     T('Who runs Maison Claire?', `Maison Claire Service Villa is owned and run by ${site.operator}. Bookings on this website go through our booking system, InnRow.`),
   ] },
   { title: 'Getting here and around', items: [

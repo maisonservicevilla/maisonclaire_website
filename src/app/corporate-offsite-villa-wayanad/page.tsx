@@ -7,7 +7,7 @@ const qa = (q: string, text: string, a?: React.ReactNode): QA => ({ q, a: a ?? <
 
 const askFirst: [string, string, string][] = [
   ['Wi-Fi', 'Ask us', 'We do not list Wi-Fi as confirmed on this site. If the team needs to work online, check with us on WhatsApp before you book.'],
-  ['GST invoice', 'Ask us', 'If your company needs a GST invoice, ask before you book so the booking can be set up the right way.'],
+  ['GST invoice', 'Not available', 'The villa is not registered for GST, so it cannot issue a GST invoice, and no GST is added to the price.'],
   ['Room sharing', `${site.sleeps} to ${site.maxGuests} people`, 'Four king rooms: two to a room sleeps 8, and one extra guest in each room takes the team to 12. Agree who shares before you arrive.'],
   ['Arrival', 'Self check-in', 'Check-in is by door keypad. Tell us when the team expects to arrive when you book, and we will confirm the check-in time.'],
 ];
@@ -42,7 +42,7 @@ export default function Page() {
       faqs={[
         qa('How many people can the villa take for a team outing?', `${site.sleeps} people two to a room, or up to ${site.maxGuests} with one extra guest in each of the four king bedrooms.`),
         qa('Is there Wi-Fi for work sessions?', 'Please ask us on WhatsApp before you book. Wi-Fi is not listed as confirmed on this site, so check it if your team needs to work online.'),
-        qa('Can you provide a GST invoice?', 'Ask us before you book. Tell us your company details and we will let you know what we can provide.'),
+        qa('Can you provide a GST invoice?', 'No. Maison Claire is not registered for GST, so it cannot issue a GST invoice, and no GST is added to the price.'),
         qa('Can we book on weekdays?', 'Yes. Pick your dates in the booking window to see which weekdays are free and the whole-villa price for them.'),
         qa('How far is the villa from Bangalore?', 'The villa is about 280 to 310 km from Bengaluru via Mysuru, Gundlupet and Muthanga. The Bandipur forest stretch is closed to private vehicles from 9 PM to 6 AM, so plan to clear it before then.'),
       ]}

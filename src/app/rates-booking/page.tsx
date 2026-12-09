@@ -37,7 +37,7 @@ export default function Page() {
               <div className="trust">
                 <div><b>Rated {site.ratings.google.score.toFixed(1)} on Google </b><span>{site.ratings.google.count} reviews, plus {site.ratings.airbnb.score} on Airbnb and {site.ratings.expedia.score}/10 on Expedia ({site.ratings.expedia.count} {site.ratings.expedia.note}), as of {site.ratings.asOf}. <a href="/reviews/">Read them</a></span></div>
                 {site.phone && <div><b>Questions before you book?</b><span>Call <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>{site.email ? <> or <a href={`mailto:${site.email}`}>email us</a></> : null}.</span></div>}
-                <div><b>No surprises</b><span>The total, with any taxes, and the cancellation terms are shown before you pay.</span></div>
+                <div><b>No surprises</b><span>Nothing is charged when you send a request. We confirm the total and the cancellation terms before you pay. <a href="/terms/">Booking terms</a>.</span></div>
               </div>
               <ol className="ledger steps">
                 <li><span className="cap cap--pool">1</span><span style={{ flex: 1 }}>Pick your dates and group size</span></li>

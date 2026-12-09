@@ -23,7 +23,7 @@ export default function Page() {
       <Header />
       <main id="main">
         <TitleBlock crumbs={<Crumbs items={[['/the-villa/', 'The villa'], ['/house-rules/', 'House rules']]} />}
-          title={<>Maison Claire <em>house rules</em></>} intro={<p>A short list so everyone knows what to expect. Cancellation terms are shown in the booking window before you pay.</p>} />
+          title={<>Maison Claire <em>house rules</em></>} intro={<p>A short list so everyone knows what to expect. Cancellation and refund terms are in our <a href="/terms/">booking terms</a>.</p>} />
         <section className="wrap" style={{ paddingBottom: 'var(--space)', maxWidth: 1000 }}>
           <ol className="ledger rules">
             {rules.map(([k, v], i) => (

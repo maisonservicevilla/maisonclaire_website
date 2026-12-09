@@ -20,8 +20,13 @@ export default function Page() {
             <p>Choose your dates and group size to see availability and the total price, then send a request. Nothing is charged when you send it. A booking is confirmed only when we confirm it with you.</p>
             <h2>Prices and payment</h2>
             <p>The price shown in the booking window is for the whole villa for the dates and number of guests you choose. When we confirm your request, we tell you the total, any advance and how to pay us directly. Those terms form part of your booking.</p>
+            <p>{site.name} is not registered for GST, so no GST is charged on direct bookings.</p>
             <h2>Cancellation</h2>
-            <p>We send the cancellation terms for your dates with our confirmation, before you pay anything. If you need to cancel or change dates, WhatsApp or email us as soon as you can.</p>
+            <ul>
+              <li><b>Regular dates:</b> cancel at least 3 days before check-in for a full refund. Cancellations made less than 3 days before check-in are not refunded.</li>
+              <li><b>Special dates</b> (Christmas, New Year and other peak dates): bookings are non-refundable. We tell you if your dates are special dates when we confirm your request, before you pay anything.</li>
+            </ul>
+            <p>To cancel or change dates, WhatsApp or email us. Refunds go back the way you paid.</p>
             <h2>Guests</h2>
             <p>The villa sleeps up to {site.maxGuests} guests (two per bedroom plus one extra in each room) unless we agree otherwise in writing. Every guest must show a valid photo ID, and the main guest must be 18 or older.</p>
             <h2>Check-out</h2>
