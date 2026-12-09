@@ -23,7 +23,9 @@ export const site = {
 
   // Booking engine (Innrow). Every booking goes through it.
   innrowId: 'maisonclaire',
-  bookingEngine: { name: 'InnRow', url: 'https://innrow.com/' },
+  bookingEngine: { name: 'InnRow', url: 'https://innrow.com/' }, // request form only: InnRow takes no payments
+  grievanceHours: 48,
+  jurisdiction: 'Wayanad, Kerala',
 
   // ---- Confirmed from listings and photos ----
   bedrooms: 4,

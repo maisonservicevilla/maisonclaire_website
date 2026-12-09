@@ -45,7 +45,7 @@ export function BookingMount({ mode, title }: { mode: 'search' | 'inline'; title
     <div className={mode === 'inline' ? 'bk-inline' : 'bk-search'} data-innrow-mount={mode} aria-label={title || 'Check availability and book'} role="region">
       <div className="bk-fallback">
         {mode === 'inline'
-          ? <p className="bk-fallback__msg"><span className="bk-wait">Loading live dates…</span><span className="bk-fail">The booking window could not load. Message, call or email us with your dates and group size, and we will reply with availability and the price.</span></p>
+          ? <p className="bk-fallback__msg"><span className="bk-wait">Live dates and prices appear here. You can also message, call or email us with your dates and group size.</span><span className="bk-fail">The booking window could not load. Message, call or email us with your dates and group size, and we will reply with availability and the price.</span></p>
           : <a href="/rates-booking/" className="btn btn--dark" data-innrow-open={site.innrowId}>Check dates and book</a>}
         {mode === 'search' && <span className="small">Check dates and book through our booking system, InnRow.</span>}
         {mode === 'inline' && <ContactLinks />}

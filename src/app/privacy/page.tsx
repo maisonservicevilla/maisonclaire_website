@@ -21,7 +21,7 @@ export default function Page() {
 
             <h2>Booking: {eng.name}</h2>
             <p>The booking form on this website is provided by <a href={eng.url} target="_blank" rel="noopener">{eng.name}</a>, our booking system. It runs inside the page from {eng.name}&apos;s own servers (app.innrow.com).</p>
-            <p>When you check dates or send a booking request, {eng.name} collects the dates, the number of guests, your name, phone number and email, any message you write and, where you pay online, your payment details. {eng.name} stores this for us and handles the payment; we use it to confirm and manage your stay, and to contact you about it.</p>
+            <p>When you check dates or send a booking request, {eng.name} collects the dates, the number of guests, your name, phone number and email, and any message you write. {eng.name} does not take payments or ask for card or bank details. It stores your request for us; we use it to confirm and manage your stay, and to contact you about it.</p>
 
             <h2>When you message or call us</h2>
             <p>If you WhatsApp, call or email us, we see your number or address and what you send. WhatsApp messages are carried by WhatsApp (Meta), under WhatsApp&apos;s own privacy terms. We use these messages only to answer you and arrange your stay.</p>
@@ -38,8 +38,10 @@ export default function Page() {
             <h2>Who else sees your information</h2>
             <p>Only the services named above, and only to do their part. If you book through Airbnb, Booking.com, MakeMyTrip, Expedia or another platform, that platform collects your details under its own privacy policy and shares with us what we need for your stay.</p>
 
-            <h2>Your choices</h2>
-            <p>You can ask us what information we hold about you, and ask us to correct or delete it, unless the law requires us to keep it. Write to {site.email ? <a href={`mailto:${site.email}`}>{site.email}</a> : 'us'} or WhatsApp {site.phoneDisplay}.</p>
+            <h2>Your rights</h2>
+            <p>We handle your personal data under India&apos;s Digital Personal Data Protection Act, 2023. You give consent when you send a booking request or message us, and you can withdraw it at any time by writing to us; we then stop using your data and delete it, except what the law requires us to keep, such as guest ID records. You can also ask what information we hold about you, and ask us to correct or delete it.</p>
+            <h2>Grievance officer</h2>
+            <p>Our grievance officer is {site.operator}. Write to {site.email ? <a href={`mailto:${site.email}`}>{site.email}</a> : 'us'} or call or WhatsApp {site.phoneDisplay}. We acknowledge every request or complaint within {site.grievanceHours} hours. If you are not satisfied with our reply, you can complain to the Data Protection Board of India.</p>
           </div>
         </section>
       </main>
