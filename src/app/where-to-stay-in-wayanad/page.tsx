@@ -42,6 +42,7 @@ export default function Page() {
       faqs={faqs}
       related={[['/meppadi/', 'Staying in Meppadi'], ['/villa-with-pool-near-kalpetta/', 'A pool villa near Kalpetta'], ['/things-to-do-near-meppadi/', 'Things to do near Meppadi'], ['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/villa-vs-resort-wayanad/', 'Villa or resort?'], ['/wayanad-3-day-itinerary/', 'A 3-day itinerary']]}
       stay="In Meppadi, 12 km from Kalpetta and 12 km from Chembra Peak."
+      offer={{ before: 'If Meppadi suits your plans, Maison Claire is a', href: '/private-pool-villa-meppadi/', link: 'private pool villa in Meppadi', after: ' for one group. It is our own villa, so weigh it against the areas below.' }}
       next={{ href: '/meppadi/', title: 'Staying in Meppadi', img: 'exterior-day' }}>
       <h2>Wayanad is bigger than it looks</h2>
       <p>Wayanad is a whole district, not one town. Driving from one end to the other takes well over an hour on hill roads, so where you sleep decides how much of each day you spend in the car. Most visitors pick one of five bases. Here is what each is close to, and who it suits.</p>
@@ -65,7 +66,7 @@ export default function Page() {
       <p>Vythiri lies on the main road at the top of the Thamarassery ghat, at about 700 metres. Lakkidi Viewpoint and Pookode Lake are close, and it is the first part of Wayanad you reach when driving up from Kozhikode. It suits a short trip where you want to arrive, see the forest and avoid long drives. The main road through it can be slow on holiday weekends.</p>
 
       <h2>Meppadi: quiet, and close to the big walks</h2>
-      <p>Meppadi is a small hill town about 12 km from Kalpetta. The Chembra Peak trek starts from a base camp near the town, and Soochipara Falls and 900 Kandi are on roads that run out of it. From Maison Claire, 900 Kandi is 9 km, Kanthanpara Falls 10 km, Chembra Peak 12 km and Soochipara Falls 15 km. Evenings are quiet, which is the point. The trade-off: Edakkal Caves and Karapuzha Dam are about 24 km away, and the north of the district is a longer drive. Read more about <a href="/meppadi/">staying in Meppadi</a>.</p>
+      <p>Meppadi is a small hill town about 12 km from Kalpetta. The Chembra Peak trek starts from a base camp near the town, and Soochipara Falls and 900 Kandi are on roads that run out of it. From Maison Claire, 900 Kandi is 9 km, Kanthanpara Falls 10 km, Chembra Peak 12 km and Soochipara Falls 15 km. Evenings are quiet, which is the point. The trade-off: Edakkal Caves and Karapuzha Dam are about 24 km away, and the north of the district is a longer drive. Read more about <a href="/meppadi/">staying in Meppadi</a>, or see our <a href="/private-pool-villa-meppadi/">private pool villa in Meppadi</a>.</p>
 
       <h2>Sulthan Bathery: the east and the Bengaluru road</h2>
       <p>Sulthan Bathery is the district's biggest transport hub, on NH 766 towards Mysuru and Bengaluru. Edakkal Caves are about 10 to 13 km away, and the town makes sense if you are driving in from Bengaluru and want to stop soon after the border. Remember that the Bandipur forest stretch on that road is closed to private vehicles from 9 PM to 6 AM.</p>

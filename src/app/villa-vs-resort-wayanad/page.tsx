@@ -78,6 +78,15 @@ export default function Page() {
       <p>A resort charges by the room, and meals usually come on top at resort prices. Book four rooms for four couples and you pay for four rooms, then four restaurant bills a day.</p>
       <p>A villa is priced for the whole house, and the group shares that one figure. Divide it by eight people and it looks very different from the same figure divided by two. Add your own breakfasts from the kitchen and the gap widens. This is why villas tend to make sense for groups and rarely for couples. To compare properly, take the full villa price for your dates and set it against the resort's room rate times the rooms you need, plus meals. Maison Claire's live dates and whole-villa price are in the <a href="/rates-booking/">booking window</a>.</p>
 
+      <h2>Resorts in Wayanad with a private pool: what to check</h2>
+      <p>Some resorts in Wayanad offer private pool rooms or pool villas, and for a couple they can be a good choice. For a family, read the details before you book:</p>
+      <ul>
+        <li><b>How many people the unit sleeps.</b> Check the maximum occupancy. If a unit sleeps two, a family of eight has to book several.</li>
+        <li><b>Whose pool it is.</b> “Private pool” can mean your own pool, or the resort’s own pool that all guests share.</li>
+        <li><b>What meals cost.</b> Without a kitchen, every meal is a restaurant bill.</li>
+      </ul>
+      <p>A whole villa answers the first two at once. At Maison Claire one pool, four bedrooms and the kitchen go to one group. See the <a href="/family-holiday-villa-wayanad/">family villa with a private pool</a>.</p>
+
       <h2>What about a homestay?</h2>
       <p>A homestay sits between the two. Under Kerala Tourism's rules, a classified homestay is a home where the owner and family live on the premises, with up to six rooms for guests. You often get home cooking and local advice, but you are a guest in someone's house and may share it with other travellers. Kerala Tourism has a separate category for serviced villas, independent furnished homes with up to six guest rooms. A villa rented whole, like ours, keeps the house for your group alone.</p>
 

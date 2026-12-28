@@ -21,6 +21,11 @@ export const site = {
   // Kerala registration: hidden until a copy of the certificate can be linked.
   registrationNo: null as string | null,
 
+  // Whole-villa prices shown on /rates-booking/ and /villa-for-12-guests-wayanad/.
+  // OWNER TO CONFIRM: null = no price is shown anywhere. To publish, set for example:
+  // { asOf: 'January 2027', applies: 'Sunday to Thursday nights, 4 to 31 January 2027', rows: [{ guests: 8, total: 0 }] }
+  prices: null as { asOf: string; applies: string; note?: string; rows: { guests: number; total: number }[] } | null,
+
   // Booking engine (Innrow). Every booking goes through it.
   innrowId: 'maisonclaire',
   bookingEngine: { name: 'InnRow', url: 'https://innrow.com/' }, // request form only: InnRow takes no payments
@@ -78,6 +83,8 @@ export const site = {
     Agoda: 'https://www.agoda.com/en-in/maison-claire-service-villa-wayanad/hotel/wayanad-in.html',
     Goibibo: 'https://www.goibibo.com/hotels/maison-claire-service-villa-wayanad-hotel-in-wayanad-1030640403706199397/',
   } as Record<string, string>,
+  // The same villa, let with three of its four bedrooms: sleeps 6, up to 9 (from the Airbnb listing). Still one group at a time.
+  threeBedroomListing: 'https://www.airbnb.co.in/rooms/1830364341960912414',
   instagram: 'https://www.instagram.com/maison.claire_/',
 
   // Road distances from the villa, as given in the property listing

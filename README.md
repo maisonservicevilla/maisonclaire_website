@@ -4,7 +4,7 @@ The official website for Maison Claire Service Villa, Meppadi, Wayanad.
 Built with Next.js as a fully static site (plain HTML and CSS, no framework
 JavaScript in the browser), ready for free hosting on Cloudflare Pages.
 
-- 22 indexable pages, plus privacy, terms and 404
+- 55 indexable pages, plus privacy, terms and 404
 - Lighthouse 100 on every page (mobile and desktop), see `docs/test-report.md`
 - Every keyword from the brief mapped to a page, see `docs/keyword-map.md`
 - All bookings go through Innrow (`maisonclaire`)
@@ -30,6 +30,7 @@ published. Fill these in and redeploy:
 | `ac: true` | Bedrooms page and keywords | Confirmed: all four bedrooms have AC. |
 | Bedroom layout | Bedrooms, family, FAQ | Confirmed: 2 bedrooms on the ground floor, 2 upstairs; 2 face Chembra Peak. Photos are captioned by what they show, not by room number. |
 | `whatsapp`, `bookingMode` | Booking fallbacks, FAQ | Confirmed: WhatsApp on +91 80060 01367; Innrow bookings are requests the owner approves. |
+| `prices` | Rates page, 12-guest page | Hidden until the owner approves. Fill in `prices` in `site.ts` and the table appears on both pages. |
 | `ratings` | Home, reviews | Figures as of October 2026. Update every few months. |
 
 Also set the domain (step 2). Locality: the site uses **Meppadi** everywhere.

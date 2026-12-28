@@ -42,6 +42,7 @@ export default function Page() {
       faqs={faqs}
       related={[['/family-holiday-villa-wayanad/', 'Family holiday villa'], ['/private-pool/', 'The private pool'], ['/kanthanpara-waterfalls/', 'Kanthanpara Falls'], ['/pookode-lake/', 'Pookode Lake'], ['/banasura-sagar-dam/', 'Banasura Sagar Dam'], ['/nri-family-holiday-wayanad/', 'Family trips home from abroad']]}
       stay="Two ground-floor bedrooms, a full kitchen for children's meals and a private pool."
+      offer={{ before: 'Staying with children? Maison Claire is a', href: '/family-holiday-villa-wayanad/', link: 'family villa in Wayanad with a private pool', after: ' and two ground-floor bedrooms.' }}
       next={{ href: '/family-holiday-villa-wayanad/', title: 'Family holidays', img: 'living-chesterfield' }}>
       <h2>Easy days out and harder ones</h2>
       <p>Wayanad is good with children because so much of it is outdoors: water, boats, forest and open views. The catch is that some of the best-known sights involve real walking. Distances below are road distances from Maison Claire in Meppadi, or from Kalpetta where we do not have a figure from the villa.</p>

@@ -8,20 +8,20 @@ Matching ignores capitals, hyphens, plurals and the words "a/an/the" (search eng
 | Page | Primary keyword |
 |---|---|
 | `/` | private pool villa in Wayanad |
-| `/the-villa/` | 4 bedroom villa with private pool in Meppadi |
-| `/private-pool/` | villa with private pool in Wayanad |
+| `/the-villa/` | 4 bedroom villa in Wayanad with private pool; 3 BHK option; service villa |
+| `/private-pool/` | villa with private pool in Wayanad; hill view villa with pool |
 | `/bedrooms/` | villa with air-conditioned bedrooms in Wayanad |
 | `/kitchen-dining/` | self catering villa in Wayanad |
 | `/living-spaces/` | villa with multiple living rooms in Wayanad |
 | `/gallery/` | Maison Claire villa photos |
-| `/rates-booking/` | book 4 bedroom villa in Wayanad |
+| `/rates-booking/` | private pool villa in Wayanad price |
 | `/reviews/` | Maison Claire villa Wayanad reviews |
 | `/faq/` | Wayanad villa FAQ |
 | `/house-rules/` | Maison Claire house rules |
 | `/contact/` | Maison Claire villa contact |
-| `/family-holiday-villa-wayanad/` | family holiday villa in Wayanad |
-| `/group-stay-villa-wayanad/` | group stay villa in Wayanad |
-| `/weekend-villa-wayanad/` | weekend villa stay in Wayanad |
+| `/family-holiday-villa-wayanad/` | Wayanad villa with private pool for family; family reunion |
+| `/group-stay-villa-wayanad/` | group stay villa in Wayanad; 8 people; two families |
+| `/weekend-villa-wayanad/` | weekend villa in Wayanad from Bangalore; this weekend; one day stay; long weekends |
 | `/location/` | villa near Meppadi, Wayanad |
 | `/meppadi/` | where to stay in Meppadi |
 | `/bangalore-to-wayanad/` | Bangalore to Wayanad by road |
@@ -29,6 +29,19 @@ Matching ignores capitals, hyphens, plurals and the words "a/an/the" (search eng
 | `/things-to-do-near-meppadi/` | things to do near Meppadi |
 | `/900-kandi-glass-bridge/` | stay near 900 Kandi glass bridge |
 | `/kanthanpara-waterfalls/` | villa near Kanthanpara waterfalls |
+| `/private-pool-villa-meppadi/` | private pool villa in Meppadi, Wayanad |
+| `/summer-vacation-villa-wayanad/` | summer vacation villa in Wayanad for family |
+| `/eid-holiday-villa-wayanad/` | Eid holiday villa in Wayanad |
+| `/onam-holiday-villa-wayanad/` | Onam holiday villa in Wayanad |
+| `/pooja-holidays-villa-wayanad/` | Pooja holidays villa in Wayanad |
+| `/villa-for-12-guests-wayanad/` | villa for 10 or 12 people in Wayanad |
+| `/friends-trip-villa-wayanad/` | villa for a group of friends in Wayanad |
+| `/corporate-offsite-villa-wayanad/` | team outing villa in Wayanad |
+| `/celebration-villa-wayanad/` | villa for birthday celebration in Wayanad |
+| `/christmas-new-year-villa-wayanad/` | new year villa in Wayanad |
+| `/villa-with-pool-near-kalpetta/` | villa with pool near Kalpetta |
+| `/villa-vs-resort-wayanad/` | villa vs resort in Wayanad |
+| `/where-to-stay-in-wayanad/` | best area to stay in Wayanad |
 
 ## Brief keywords
 

@@ -27,6 +27,7 @@ export default function Page() {
       ]}
       related={[['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/calicut-to-wayanad/', 'Calicut to Wayanad'], ['/malappuram-to-wayanad/', 'Malappuram to Wayanad'], ['/family-holiday-villa-wayanad/', 'Family holiday villa'], ['/nri-family-holiday-wayanad/', 'NRI family holidays'], ['/best-time-to-visit-wayanad/', 'Best time to visit Wayanad']]}
       stay="About 250 km from Kochi, at the top of both ghat routes."
+      offer={{ before: 'After a long drive, have the house to yourselves. Maison Claire is a', href: '/family-holiday-villa-wayanad/', link: 'family villa with a private pool', after: ' in Meppadi.' }}
       next={{ href: '/malappuram-to-wayanad/', title: 'Malappuram to Wayanad', img: 'terrace-view' }}
       updated={['2026-11-22', '22 November 2026']}
       about={{ '@type': 'Trip', name: 'Kochi to Wayanad by road' }}>

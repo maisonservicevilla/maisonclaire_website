@@ -2,12 +2,18 @@ import { site } from '@/content/site';
 import { meta, lodgingSchema } from '@/lib/meta';
 import { Header } from '@/components/Chrome';
 import { Img } from '@/components/Img';
-import { Crumbs, JsonLd, NextChapter } from '@/components/Bits';
+import { Crumbs, Faq, JsonLd, NextChapter, type QA } from '@/components/Bits';
 import { BookingBand, TitleBlock } from '@/components/Sections';
 import { InShort } from '@/components/Sections';
 
-export const metadata = meta('/the-villa/', '4 Bedroom Villa with Private Pool in Meppadi | Maison Claire',
+export const metadata = meta('/the-villa/', '4 Bedroom Villa in Wayanad with Private Pool | Maison Claire',
   'A two-storey, 4-bedroom holiday home in Meppadi, Wayanad: king beds, attached baths, three lounges, a full kitchen and a private pool.', { image: 'exterior-day' });
+
+const faqs: QA[] = [
+  { q: 'What is a service villa in Wayanad?', text: 'A service villa is a furnished house rented whole to guests, rather than a room in a hotel or in the owner\u2019s home. At Maison Claire, one group has all four bedrooms, the kitchen, the lounges and the private pool. Check-in is by door keypad, and the owner is on WhatsApp.', a: <p>A service villa is a furnished house rented whole to guests, rather than a room in a hotel or in the owner’s home. At Maison Claire, one group has all four bedrooms, the kitchen, the lounges and the private pool. Check-in is by door keypad, and the owner is on WhatsApp.</p> },
+  { q: 'Is Maison Claire a homestay?', text: 'No. In a homestay the owner\u2019s family lives in the house. Maison Claire is rented whole, so your group has the house, the private pool and the kitchen to itself.', a: <p>No. In a homestay the owner’s family lives in the house. Maison Claire is rented whole, so your group has the house, the private pool and the kitchen to itself. Our <a href="/villa-vs-resort-wayanad/">villa or resort guide</a> explains the difference.</p> },
+  { q: 'Can we rent the entire villa?', text: 'Yes. The entire villa is rented to one group at a time, including the pool, garden, kitchen and lounges.', a: <p>Yes. The entire villa is rented to one group at a time, including the pool, garden, kitchen and lounges. <a href="/rates-booking/">See dates and the price</a>.</p> },
+];
 
 export default function Page() {
   return (
@@ -78,6 +84,31 @@ export default function Page() {
               <p className="cap cap--pool">Good to know</p>
               <p className="body">Check-out is by {site.checkOut}{site.checkIn ? `, check-in from ${site.checkIn}` : ''}. Every guest needs a photo ID, and the main guest must be 18 or over. <a href="/house-rules/">Read the house rules</a>.</p>
             </div>
+          </div>
+        </section>
+
+        <section className="section wrap" id="three-bedrooms">
+          <div className="g12">
+            <div className="c-1-4 stack"><p className="cap cap--pool">Smaller groups</p><h2 className="d2">Only need <em>three bedrooms?</em></h2></div>
+            <div className="c-6-7 prose">
+              <p>Six of you? Take Maison Claire as a 3 BHK villa: three bedrooms instead of four, with the same private pool. It sleeps 6, or up to 9 with one extra guest in each room.</p>
+              <p>You still have the villa to yourselves. No other guests stay in the house, and the pool, kitchen, lounges and garden are yours. Ask for the three-bedroom option on WhatsApp, or see it on <a href={site.threeBedroomListing} target="_blank" rel="noopener">Airbnb<span className="sr-only"> (opens in a new tab)</span></a>.</p>
+              <table>
+                <thead><tr><th scope="col">Your group</th><th scope="col">Bedrooms</th><th scope="col">How you sleep</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">6 people</th><td>3</td><td>Two to a room</td></tr>
+                  <tr><th scope="row">8 people</th><td>4</td><td>Two to a room</td></tr>
+                  <tr><th scope="row">10 to {site.maxGuests} people</th><td>4</td><td>Two to a room, plus one extra guest where needed. See the <a href="/villa-for-12-guests-wayanad/">sleeping plan</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section className="section--tight wrap">
+          <div className="g12">
+            <div className="c-1-4"><h2 className="d2">Questions <em>about the villa</em></h2></div>
+            <div className="c-6-7"><Faq items={faqs} /></div>
           </div>
         </section>
 

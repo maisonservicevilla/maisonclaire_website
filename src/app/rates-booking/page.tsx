@@ -5,12 +5,15 @@ import { Img } from '@/components/Img';
 import { BookingMount } from '@/components/Book';
 import { Crumbs, Faq, type QA } from '@/components/Bits';
 import { InShort } from '@/components/Sections';
+import { PriceTable } from '@/components/Prices';
 
 export const metadata = meta('/rates-booking/', 'Book a 4 Bedroom Villa in Wayanad | Rates & Live Dates',
   'See live dates and the price for the whole of Maison Claire, a 4-bedroom private pool villa in Meppadi, Wayanad. One price for the villa, up to 12 guests.', { image: 'exterior-day' });
 
 const faqs: QA[] = [
-  { q: 'Is the price for the whole villa?', a: <p>Yes. One nightly price covers the entire house for your group of up to {site.maxGuests}. The booking window shows the exact total, with any taxes, before you confirm.</p>, text: `Yes. One nightly price covers the entire house for a group of up to ${site.maxGuests}. The booking window shows the exact total before you confirm.` },
+  { q: 'Is the price for the whole villa?', a: <p>Yes. You get one total for the whole house, based on your dates and number of guests, up to {site.maxGuests}. The booking window shows the exact total, with any taxes, before you confirm.</p>, text: `Yes. You get one total for the whole house, based on your dates and number of guests, up to ${site.maxGuests}. The booking window shows the exact total, with any taxes, before you confirm.` },
+  { q: 'How much does a private pool villa in Wayanad cost per night?', a: <p>At Maison Claire the price is for the whole villa and depends on your dates and group size. Choose both in the booking window above to see the exact total for your stay. For the cost per person, divide it by the number of guests, up to {site.maxGuests}.</p>, text: `At Maison Claire the price is for the whole villa and depends on the dates and group size. The booking window shows the exact total for your stay. For the cost per person, divide it by the number of guests, up to ${site.maxGuests}.` },
+  { q: 'Which nights cost less?', a: <p>Prices change by date. Compare a few nights in the booking window to see the difference.</p>, text: 'Prices change by date. Compare a few nights in the booking window to see the difference.' },
   { q: 'Is my booking confirmed straight away?', a: <p>You send a booking request with your dates and group size. We check it and confirm with you, and your stay is booked once we have confirmed.</p>, text: 'You send a booking request with your dates and group size. The villa checks it and confirms with you, and your stay is booked once it is confirmed.' },
   { q: 'Can we book on Airbnb or Booking.com instead?', a: <p>Yes, Maison Claire is listed on {Object.keys(site.listings).slice(0, 3).join(', ')} and more. Booking here goes straight to us.</p>, text: 'Yes, Maison Claire is also listed on Airbnb, Booking.com and MakeMyTrip. Booking on this website goes straight to the villa.' },
   { q: 'What time is check-out?', a: <p>By {site.checkOut}.{site.checkIn ? ` Check-in is from ${site.checkIn}.` : ''}</p>, text: `Check-out is by ${site.checkOut}.` },
@@ -52,6 +55,23 @@ export default function Page() {
         <InShort>
           <p>You pay one price for the whole villa, not per room, for up to 12 guests. Your request goes straight to the owner, who confirms it with you.</p>
         </InShort>
+
+        <PriceTable />
+
+        <section className="section--tight wrap" id="how-the-price-works">
+          <div className="g12">
+            <div className="c-1-4 stack"><p className="cap cap--pool">How the price works</p><h2 className="d2">How our price <em>works</em></h2></div>
+            <div className="c-6-7 prose">
+              <p>Maison Claire has one price per night for the whole villa. It is not a per-head rate, and you do not pay by the room. Three things change it:</p>
+              <ul>
+                <li><b>Your dates.</b> Weekends, school holidays and festivals can cost more than ordinary weekdays.</li>
+                <li><b>Your group size.</b> Enter the real number, children included, to see the right total.</li>
+                <li><b>Your bedrooms.</b> A group of six can ask for the <a href="/the-villa/#three-bedrooms">three-bedroom option</a>.</li>
+              </ul>
+              <p>To compare with a per-head price you have seen elsewhere, divide the total by the number of people staying. Then check what each one includes: here it is four bedrooms with bathrooms, a kitchen and a pool that no other group uses.</p>
+            </div>
+          </div>
+        </section>
 
         <section className="band-dark section--tight">
           <div className="wrap g12">

@@ -72,6 +72,16 @@ export default function Page() {
           </div>
         </section>
 
+        <section className="section--tight wrap">
+          <div className="g12">
+            <div className="c-1-4 stack"><p className="cap cap--pool">05 — The view</p><h2 className="d2">A hill view villa <em>with its own pool</em></h2></div>
+            <div className="c-6-7 prose">
+              <p>The infinity edge is on the side of the pool that faces the hills. Mornings are clearest, and at dusk the ridges turn blue in layers. Two of the bedrooms look towards Chembra Peak, and the terrace and balconies face the trees and hills.</p>
+              <p>Many infinity pools in Wayanad belong to resorts and are shared by every guest. This one belongs to a <a href="/">private pool villa in Wayanad</a> that takes one group at a time. See it at different hours in the <a href="/gallery/">gallery</a>.</p>
+            </div>
+          </div>
+        </section>
+
         <BookingBand title="Have the pool to yourselves" />
         <NextChapter href="/location/" title="Location" img="terrace-view" />
       </main>

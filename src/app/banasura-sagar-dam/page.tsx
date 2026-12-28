@@ -43,6 +43,7 @@ export default function Page() {
         ['/wayanad-3-day-itinerary/', 'A 3-day Wayanad itinerary'],
       ]}
       stay="About 35 km from Banasura, through Kalpetta. Room for the whole group of up to 12."
+      offer={{ before: 'Need a base for the group? Maison Claire is a', href: '/group-stay-villa-wayanad/', link: 'group stay villa in Wayanad', after: ' with four bedrooms and a private pool.' }}
       next={{ href: '/pookode-lake/', title: 'Pookode Lake', img: 'terrace-view' }}
       about={{ '@type': 'TouristAttraction', name: 'Banasura Sagar Dam', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What Banasura Sagar is</h2>

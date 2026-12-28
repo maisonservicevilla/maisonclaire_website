@@ -25,6 +25,7 @@ export default function Page() {
       ]}
       related={[['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/calicut-to-wayanad/', 'Calicut to Wayanad'], ['/nri-family-holiday-wayanad/', 'NRI family holidays'], ['/family-holiday-villa-wayanad/', 'Family holiday villa'], ['/wayanad-travel-update/', 'Wayanad travel update']]}
       stay="Roughly 110 to 120 km from Kannur airport, in south Wayanad."
+      offer={{ before: 'Bringing the whole family? Maison Claire is a', href: '/villa-for-12-guests-wayanad/', link: 'villa for 10 to 12 people in Wayanad', after: ' with one private pool.' }}
       next={{ href: '/nri-family-holiday-wayanad/', title: 'NRI family holidays', img: 'living-chesterfield' }}
       updated={['2026-11-22', '22 November 2026']}
       about={{ '@type': 'Trip', name: 'Kannur to Wayanad by road' }}>

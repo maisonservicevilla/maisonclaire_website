@@ -39,8 +39,9 @@ export default function Page() {
         ['Onmanorama: Thamarassery ghat road reopens (Aug 2025)', 'https://www.onmanorama.com/news/kerala/2025/08/29/thamarassery-ghat-road-reopens.html'],
       ]}
       faqs={faqs}
-      related={[['/wayanad-travel-update/', 'Latest Wayanad travel update'], ['/best-time-to-visit-wayanad/', 'Best time to visit'], ['/soochipara-waterfalls/', 'Soochipara Falls'], ['/kanthanpara-waterfalls/', 'Kanthanpara Falls'], ['/living-spaces/', 'The lounges at the villa'], ['/how-to-reach-wayanad/', 'How to reach Wayanad']]}
+      related={[['/wayanad-travel-update/', 'Latest Wayanad travel update'], ['/onam-holiday-villa-wayanad/', 'Onam at the villa'], ['/best-time-to-visit-wayanad/', 'Best time to visit'], ['/soochipara-waterfalls/', 'Soochipara Falls'], ['/kanthanpara-waterfalls/', 'Kanthanpara Falls'], ['/living-spaces/', 'The lounges at the villa'], ['/how-to-reach-wayanad/', 'How to reach Wayanad']]}
       stay="Three lounges and a terrace for rainy afternoons, and a pool for the dry spells."
+      offer={{ before: 'Coming in the rains? Maison Claire is a', href: '/living-spaces/', link: 'villa with three lounges', after: ' and a kitchen, so a wet day is still a good one.' }}
       next={{ href: '/wayanad-travel-update/', title: 'Travel update', img: 'balcony-view' }}>
       <h2>Is Wayanad safe in the monsoon?</h2>
       <p>For most visitors, yes, with sensible planning. Wayanad receives heavy rain from June to September, and the hills carry a landslide risk in the worst of it. Day to day, that mostly means wet roads, slower driving and the occasional day when the district closes tourist spots because of an alert. People who come in the monsoon and enjoy it tend to have one thing in common: they leave room in their plans.</p>
@@ -80,6 +81,10 @@ export default function Page() {
         <li><b>A torch and a power bank.</b> Useful on dark, wet evenings and on roads with patchy signal.</li>
         <li><b>Photo ID for every guest.</b> The villa needs it at check-in.</li>
       </ul>
+
+      <h2>Choosing a villa for the monsoon</h2>
+      <p>In the rains you will spend more time indoors than you expect, so choose the house as carefully as the sights. Look for more than one sitting room, a kitchen so nobody has to drive out for dinner, and a bathroom for each bedroom when everyone comes back wet. Ask how the last stretch of road copes with heavy rain, and keep your plans loose in case an alert closes the ghat.</p>
+      <p>Maison Claire has three lounges, a full kitchen, a washing machine and four bedrooms with their own bathrooms. The pool is outdoors, so it is for the dry spells.</p>
 
       <h2>A rainy day at the villa</h2>
       <p>Some of the best monsoon days are spent indoors. Maison Claire has three lounges, a terrace and balconies facing the hills, and a full kitchen for a long lunch. When the rain stops, the pool is there. For a rainy-season stay, check dates and the whole-villa price in the <a href="/rates-booking/">booking window</a>, or ask us on WhatsApp how the week looks around Meppadi.</p>

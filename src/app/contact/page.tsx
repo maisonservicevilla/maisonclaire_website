@@ -26,6 +26,7 @@ export default function Page() {
                 <div><a className="crow" href={site.instagram} target="_blank" rel="noopener"><span className="cap cap--muted">Instagram</span><span className="crow__v">@maison.claire_<span className="sr-only"> (opens in a new tab)</span></span></a></div>
                 <div><div className="crow"><span className="cap cap--muted">Dates and booking</span><BookButton className="btn btn--dark">Check dates</BookButton></div></div>
               </div>
+              {site.phone && <p className="body" style={{ marginTop: 24 }}>The contact number for the villa is <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>, for calls and WhatsApp. For the quickest answer, send your dates, the number of guests and how many are children.</p>}
               <p className="small" style={{ marginTop: 24 }}>Booked through Airbnb, Booking.com or another site? Message us through that site so your booking details stay in one place.</p>
               <div className="note stack-s" style={{ marginTop: 32 }}>
                 <h2 className="cap cap--pool">Who we are</h2>

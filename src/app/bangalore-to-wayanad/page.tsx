@@ -12,6 +12,7 @@ export default function Page() {
       img="villa-night-pool" imgAlt="Maison Claire and its pool lit up at night" imgCaption="Maison Claire at night. Plan to arrive before dark: the forest road closes at 9 PM."
       aside={<FactBox rows={[['Distance', 'About 280–310 km'], ['Drive time', 'About 6–7.5 hours'], ['Main route', 'Via Mysuru and Bandipur'], ['Forest closed', '9 PM to 6 AM'], ['Best season', 'October to May']]} />}
       sources={[['Tejas Travels: Bangalore to Wayanad travel guide (2025)', 'https://www.tejastravels.com/blogs/travel-guides/bangalore-to-wayanad-travel-guide'], ['Wikipedia: 900 Kandi (Meppadi distances)', 'https://en.wikipedia.org/wiki/900_Kandi']]}
+      offer={{ before: 'Planning a long weekend? See our', href: '/weekend-villa-wayanad/#from-bangalore', link: 'weekend villa plan from Bangalore', after: ', timed around the Bandipur gate.' }}
       next={{ href: '/location/', title: 'Location', img: 'terrace-view' }}
       about={{ '@type': 'Trip', name: 'Bangalore to Wayanad by road' }}>
       <h2>The usual route</h2>

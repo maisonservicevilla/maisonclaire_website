@@ -12,8 +12,8 @@ const days: [string, string, React.ReactNode][] = [
   ['Last morning', 'Check-out 11 AM', <>Coffee on the balcony, pack up, and stop at Lakkidi on the way down to Kozhikode. Parking at the viewpoint is banned, so do not stop on the ghat; see our <a href="/lakkidi-viewpoint/">Lakkidi page</a> for details.</>],
 ];
 
-export const metadata = meta('/friends-trip-villa-wayanad/', 'Wayanad Trip with Friends | Private Villa, Meppadi',
-  'Planning a Wayanad trip with friends? Book a whole villa in Meppadi: four king rooms with bathrooms, three lounges and a private pool.', { image: 'living-teal' });
+export const metadata = meta('/friends-trip-villa-wayanad/', 'Villa for Friends in Wayanad | Private Pool, Whole House',
+  'Planning a Wayanad trip with friends? A villa for a group of friends in Meppadi: four king rooms with bathrooms, three lounges and a private pool.', { image: 'living-teal' });
 
 export default function Page() {
   return (
@@ -38,6 +38,7 @@ export default function Page() {
         { h: 'Pool evenings', t: <p>Back from the trek, the infinity pool is waiting, and its underwater lights mean the evening carries on after sunset. Only your group uses it. More on the <a href="/private-pool/">private pool</a>.</p>, img: 'pool-dusk', alt: 'Turquoise infinity pool at dusk with layered hills and a pink sky' },
       ]}
       plan={{ title: <>House rules, <em>briefly</em></>, body: <><p>The main guest must be 18 or over and every guest needs a photo ID. Pets are not allowed, and check-out is at 11 AM.</p><p>Read the full <a href="/house-rules/">house rules</a> before you book, and message us on WhatsApp about anything they do not cover. It is quicker to ask first than to change plans on the day.</p></> }}
+      more={[{ id: 'splitting', title: <>Splitting the cost <em>fairly</em></>, body: <><p>The villa has one price for the whole house, not a rate per head, so there is one total to split. With eight friends in four king rooms, divide it by eight.</p><p>Enter your real headcount in the <a href="/rates-booking/">booking window</a> before you collect money, because the price changes with the number of guests. Six of you? Ask for the <a href="/the-villa/#three-bedrooms">three-bedroom option</a>. Ask us about music or a party before you book.</p></> }]}
       plan2={<p>Maison Claire is a villa for a friends group in Wayanad: one booking, the whole house, and a private pool villa for friends in Kerala with room for {site.sleeps}, or up to {site.maxGuests} with an extra guest in each room. Once the group chat agrees on a weekend, pick those dates in the booking window to see the whole-villa price.</p>}
       faqs={[
         qa('Can a group of friends book the whole villa?', 'Yes. The villa is rented whole to one group at a time, so nobody else shares the house or the pool. House rules apply to every booking.',

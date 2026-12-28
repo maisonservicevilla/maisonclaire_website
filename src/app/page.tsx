@@ -163,6 +163,13 @@ export default function Home() {
           </div>
         </section>
 
+        <nav className="wrap related" aria-labelledby="ways">
+          <p id="ways" className="cap cap--pool">More ways to stay</p>
+          <ul className="x">
+            {([['/villa-for-12-guests-wayanad/', 'A villa for 10 to 12 people'], ['/private-pool-villa-meppadi/', 'Private pool villa in Meppadi'], ['/celebration-villa-wayanad/', 'Birthdays and anniversaries'], ['/corporate-offsite-villa-wayanad/', 'Team outings'], ['/summer-vacation-villa-wayanad/', 'Summer holidays 2027'], ['/the-villa/#three-bedrooms', 'Three-bedroom option']] as [string, string][]).map(([h, t]) => <li key={h}><a href={h}>{t} <span aria-hidden="true">→</span></a></li>)}
+          </ul>
+        </nav>
+
         <BookingBand />
 
         {/* FAQ */}

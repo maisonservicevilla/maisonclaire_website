@@ -45,6 +45,7 @@ export default function Page() {
         ['/wayanad-3-day-itinerary/', 'A 3-day Wayanad itinerary'],
       ]}
       stay="24 km from Karapuzha, and the same distance from Edakkal."
+      offer={{ before: 'Visiting with children or parents? Maison Claire, 24 km away, is a', href: '/family-holiday-villa-wayanad/', link: 'family villa with a private pool', after: '.' }}
       next={{ href: '/edakkal-caves/', title: 'Edakkal Caves', img: 'place-edakkal' }}
       about={{ '@type': 'TouristAttraction', name: 'Karapuzha Dam', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What to expect at Karapuzha</h2>

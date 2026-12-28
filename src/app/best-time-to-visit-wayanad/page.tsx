@@ -41,6 +41,7 @@ export default function Page() {
       faqs={faqs}
       related={[['/wayanad-in-december/', 'Wayanad in December'], ['/monsoon-in-wayanad/', 'Wayanad in the monsoon'], ['/chembra-peak-trek/', 'The Chembra Peak trek'], ['/wayanad-3-day-itinerary/', 'A 3-day itinerary'], ['/wayanad-travel-update/', 'Latest travel update']]}
       stay="12 km from the Chembra trek, so you can start early in trekking season."
+      offer={{ before: 'Know your month already? See our', href: '/summer-vacation-villa-wayanad/', link: 'summer vacation villa', after: ' page, or check any date below.' }}
       next={{ href: '/wayanad-in-december/', title: 'Wayanad in December', img: 'pool-dusk' }}>
       <h2>Wayanad through the year</h2>
       <p>Wayanad is hill country in the Western Ghats, and what changes most through the year is the rain. Here is how the seasons feel on the ground.</p>
@@ -57,7 +58,7 @@ export default function Page() {
       <p>This is the season most people picture when they think of Wayanad. The monsoon has passed, the hills are still green, and early mornings often start in cloud that lifts by mid-morning. Nights get properly cool, so you will want a jacket on the terrace. November to February is the peak season, and December is the busiest month of all. Read our guide to <a href="/wayanad-in-december/">Wayanad in December</a> if you are coming then.</p>
 
       <h2>March to May: warmer and quieter</h2>
-      <p>The days warm up and the crowds thin out on weekdays. Waterfalls carry less water by late summer, but the roads are dry and the drive up the ghat is easier. A private pool earns its keep in these months: an afternoon swim after a morning out is a good rhythm.</p>
+      <p>The days warm up and the crowds thin out on weekdays. Waterfalls carry less water by late summer, but the roads are dry and the drive up the ghat is easier. A private pool earns its keep in these months: an afternoon swim after a morning out is a good rhythm. For the school holidays, see our <a href="/summer-vacation-villa-wayanad/">summer vacation villa</a> page.</p>
 
       <h2>June to September: the monsoon</h2>
       <p>The monsoon brings the heaviest rain of the year. Waterfalls such as Soochipara and Kanthanpara are at their fullest, and the district is at its greenest. It is also when heavy-rain alerts are most likely. On those days the district administration can close tourist spots, and there is a landslide risk in the hills. Many people still come, but with flexible plans. See our <a href="/monsoon-in-wayanad/">monsoon guide</a>.</p>

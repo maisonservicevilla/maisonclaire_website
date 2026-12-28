@@ -25,8 +25,9 @@ export default function Page() {
         { q: 'What time does the Bavali checkpost close?', a: <p>The Bavali forest checkpost on the HD Kote to Mananthavady road shuts at 6 PM and the road is closed at night. It is the shortest way to Mananthavady, but only in the daytime.</p>, text: 'The Bavali forest checkpost on the HD Kote to Mananthavady road shuts at 6 PM and the road is closed at night. It is the shortest way to Mananthavady, but only in the daytime.' },
         { q: 'Do we see wild animals on the Bandipur road?', a: <p>Often. Deer, elephants and other animals cross the road through Bandipur and Muthanga. Drive slowly, stay in the car, and do not stop to feed or photograph animals at close range.</p>, text: 'Often. Deer, elephants and other animals cross the road through Bandipur and Muthanga. Drive slowly, stay in the car, and do not stop to feed or photograph animals at close range.' },
       ]}
-      related={[['/bangalore-to-wayanad/', 'Bangalore to Wayanad'], ['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/ooty-to-wayanad/', 'Ooty to Wayanad'], ['/edakkal-caves/', 'Edakkal Caves'], ['/weekend-villa-wayanad/', 'A weekend villa in Wayanad'], ['/location/', 'Location']]}
+      related={[['/bangalore-to-wayanad/', 'Bangalore to Wayanad'], ['/pooja-holidays-villa-wayanad/', 'Dasara and Pooja holidays'], ['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/ooty-to-wayanad/', 'Ooty to Wayanad'], ['/edakkal-caves/', 'Edakkal Caves'], ['/weekend-villa-wayanad/', 'A weekend villa in Wayanad'], ['/location/', 'Location']]}
       stay="About 145 km from Mysuru, 12 km past Kalpetta."
+      offer={{ before: 'Driving over with family or friends? Maison Claire is a', href: '/the-villa/', link: '4 bedroom villa in Wayanad with a private pool', after: ', about 145 km from Mysuru.' }}
       next={{ href: '/bangalore-to-wayanad/', title: 'Bangalore to Wayanad', img: 'villa-night-pool' }}
       updated={['2026-11-22', '22 November 2026']}
       about={{ '@type': 'Trip', name: 'Mysore to Wayanad by road' }}>

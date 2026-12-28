@@ -26,6 +26,7 @@ export default function Page() {
       ]}
       related={[['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/mysore-to-wayanad/', 'Mysore to Wayanad'], ['/malappuram-to-wayanad/', 'Malappuram to Wayanad'], ['/wayanad-3-day-itinerary/', 'A 3-day Wayanad itinerary'], ['/chembra-peak-trek/', 'Chembra Peak trek'], ['/where-to-stay-in-wayanad/', 'Where to stay in Wayanad']]}
       stay="On the Gudalur road, the first part of Wayanad you reach from Ooty."
+      offer={{ before: 'Coming down from Ooty with family? Stay at a', href: '/family-holiday-villa-wayanad/', link: 'family villa in Wayanad with a private pool', after: ', on the Gudalur road side of the district.' }}
       next={{ href: '/wayanad-3-day-itinerary/', title: 'A 3-day Wayanad itinerary', img: 'pool-infinity-mountain' }}
       updated={['2026-11-22', '22 November 2026']}
       about={{ '@type': 'Trip', name: 'Ooty to Wayanad by road' }}>

@@ -44,6 +44,7 @@ export default function Page() {
         ['/karapuzha-dam/', 'Karapuzha Dam'],
       ]}
       stay="A stop on the way in from Kozhikode, then on to the villa in Meppadi."
+      offer={{ before: 'Visiting with family? Maison Claire in Meppadi is a', href: '/family-holiday-villa-wayanad/', link: 'family villa in Wayanad with a private pool', after: '.' }}
       next={{ href: '/lakkidi-viewpoint/', title: 'Lakkidi viewpoint', img: 'place-lakkidi' }}
       about={{ '@type': 'TouristAttraction', name: 'Pookode Lake', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What Pookode Lake is like</h2>

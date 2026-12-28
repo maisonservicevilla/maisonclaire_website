@@ -42,6 +42,7 @@ export default function Page() {
       faqs={faqs}
       related={[['/lakkidi-viewpoint/', 'Lakkidi Viewpoint'], ['/pookode-lake/', 'Pookode Lake'], ['/chembra-peak-trek/', 'The Chembra Peak trek'], ['/900-kandi-glass-bridge/', '900 Kandi glass bridge'], ['/edakkal-caves/', 'Edakkal Caves'], ['/karapuzha-dam/', 'Karapuzha Dam']]}
       stay="9 km from 900 Kandi, 12 km from Chembra, 24 km from Edakkal."
+      offer={{ before: 'This plan starts from Maison Claire, a', href: '/the-villa/', link: '4 bedroom villa in Wayanad', after: ' with a private pool.' }}
       next={{ href: '/things-to-do-near-meppadi/', title: 'Things to do near Meppadi', img: 'pool-view-portrait' }}>
       <h2>Before you start</h2>
       <p>This plan assumes you arrive from Kozhikode up the Thamarassery ghat road and stay in Meppadi. All distances on days two and three are road distances from Maison Claire. Two rules shape it: Edakkal Caves is closed on Mondays, so do not put day three on a Monday, and the Chembra trek needs an early start. Coming from Bengaluru instead? Edakkal is near Sulthan Bathery, on your way in, so see it on day one and save Lakkidi and Pookode for a day trip later. See <a href="/how-to-reach-wayanad/">how to reach Wayanad</a>.</p>

@@ -25,6 +25,7 @@ export default function Page() {
       ]}
       related={[['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/calicut-to-wayanad/', 'Calicut to Wayanad'], ['/kochi-to-wayanad/', 'Kochi to Wayanad'], ['/ooty-to-wayanad/', 'Ooty to Wayanad'], ['/friends-trip-villa-wayanad/', 'A villa for a friends trip'], ['/meppadi/', 'About Meppadi']]}
       stay="On the Meppadi side of Wayanad, the first area you reach from the Nadukani ghat."
+      offer={{ before: 'The Nilambur road brings you to our side of the hills. Maison Claire is a', href: '/private-pool-villa-meppadi/', link: 'private pool villa in Meppadi', after: ' for one family or group.' }}
       next={{ href: '/meppadi/', title: 'Meppadi', img: 'exterior-path' }}
       updated={['2026-11-22', '22 November 2026']}
       about={{ '@type': 'Trip', name: 'Malappuram to Wayanad by road' }}>
@@ -71,6 +72,9 @@ export default function Page() {
         <li>Expect patchy mobile signal on the climb. Download an offline map before you leave.</li>
         <li>In the monsoon, check the <a href="/wayanad-travel-update/">Wayanad travel update</a> before setting off.</li>
       </ul>
+
+      <h2>A pool villa on the Malappuram side</h2>
+      <p>For families from Manjeri, Nilambur or Perinthalmanna, Meppadi is the nearest corner of Wayanad by the Nadukani road, so more of a short trip is spent at the villa and less in the car. One night works. Two nights give you a morning at Soochipara or 900 Kandi and an afternoon in a <a href="/private-pool/">private pool</a> that only your family uses. Travelling for Eid? See the <a href="/eid-holiday-villa-wayanad/">Eid holiday page</a>.</p>
 
       <h2>Arriving at Maison Claire</h2>
       <p>Coming up from Nilambur, Meppadi is the first part of Wayanad you reach, which makes the villa an easy base. It is rented whole to one group, with four king bedrooms and a private pool facing the hills; see <a href="/the-villa/">the villa</a>. Check-in is by door keypad, and restaurants are about 200 m away. If the Nadukani ghat sounds new to you, WhatsApp us on +91 80060 01367 before you set off; the booking window shows free dates and the whole-villa price.</p>

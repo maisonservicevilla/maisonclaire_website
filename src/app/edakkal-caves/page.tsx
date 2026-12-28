@@ -44,6 +44,7 @@ export default function Page() {
         ['/wayanad-with-kids/', 'Wayanad with kids'],
       ]}
       stay="24 km from Edakkal, so a morning start is easy."
+      offer={{ before: 'Travelling as a group? Maison Claire, 24 km away, is a', href: '/group-stay-villa-wayanad/', link: 'group stay villa in Wayanad', after: ' with its own pool.' }}
       next={{ href: '/karapuzha-dam/', title: 'Karapuzha Dam', img: 'place-karapuzha' }}
       about={{ '@type': 'TouristAttraction', name: 'Edakkal Caves', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>Edakkal Caves timings at a glance</h2>

@@ -12,6 +12,7 @@ export default function Page() {
       img="place-kandi" imgAlt="Forested hills and mountains seen from 900 Kandi" imgCaption={<>The view from 900 Kandi, 9 km from the villa. Photo: <a href="https://commons.wikimedia.org/wiki/File:View_from_900_kandi_IMG20260126154406.jpg" target="_blank" rel="noopener">SijiR</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></>}
       aside={<FactBox rows={[['From the villa', '9 km'], ['Getting there', 'Jeep from Meppadi'], ['Tickets', 'Bought at the site'], ['Best season', 'October to May']]} />}
       sources={[['Wikipedia: 900 Kandi', 'https://en.wikipedia.org/wiki/900_Kandi'], ['Housing.com: Wayanad glass bridge guide', 'https://housing.com/news/travellers-guide-to-wayanad-glass-bridge']]}
+      offer={{ before: 'Bringing the family? Maison Claire, 9 km away, is a', href: '/family-holiday-villa-wayanad/', link: 'family villa with a private pool', after: ' in Meppadi.' }}
       next={{ href: '/kanthanpara-waterfalls/', title: 'Kanthanpara Falls', img: 'exterior-path' }}
       about={{ '@type': 'TouristAttraction', name: '900 Kandi', address: { '@type': 'PostalAddress', addressLocality: 'Meppadi', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What 900 Kandi is</h2>
@@ -29,6 +30,10 @@ export default function Page() {
 
       <h2>Make a day of it</h2>
       <p>Soochipara Falls is on the same road out of Meppadi, so the two pair well. Kanthanpara Falls (10 km from the villa) is a gentler stop for an afternoon. See all <a href="/things-to-do-near-meppadi/">things to do near Meppadi</a>.</p>
+
+      <h2>Where to stay near 900 Kandi with family</h2>
+      <p>Stays inside the 900 Kandi forest are mostly camps, hostels and small resorts at the end of a rough jeep track. They suit young groups who want to be in the forest at night. With children or grandparents, it is easier to sleep near Meppadi and take the jeep up for the morning.</p>
+      <p>Maison Claire is 9 km away: a <a href="/family-holiday-villa-wayanad/">family villa with a private pool</a>, two ground-floor bedrooms and a kitchen, rented to one group of up to 12.</p>
     </Guide>
   );
 }

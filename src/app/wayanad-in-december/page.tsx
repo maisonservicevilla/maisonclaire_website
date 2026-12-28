@@ -39,6 +39,8 @@ export default function Page() {
       faqs={faqs}
       related={[['/christmas-new-year-villa-wayanad/', 'Christmas and New Year at the villa'], ['/best-time-to-visit-wayanad/', 'Best time to visit Wayanad'], ['/calicut-to-wayanad/', 'Calicut to Wayanad'], ['/bangalore-to-wayanad/', 'Bangalore to Wayanad'], ['/chembra-peak-trek/', 'The Chembra Peak trek']]}
       stay="A whole house for your group over Christmas and New Year, with your own pool."
+      offer={{ before: 'Coming for the holidays? See our', href: '/christmas-new-year-villa-wayanad/', link: 'new year villa in Wayanad', after: ' for one group.' }}
+      updated={['2026-12-29', '29 December 2026']}
       next={{ href: '/christmas-new-year-villa-wayanad/', title: 'Christmas and New Year', img: 'villa-night-pool' }}>
       <h2>What December is like</h2>
       <p>December sits in the middle of Wayanad's cool season. The monsoon is long gone, the hills are still green, and many mornings start in mist that hangs over the valleys before burning off. Days are pleasant for walking. Nights are cool, and by late evening most people want a jacket or a blanket on the terrace.</p>
@@ -48,7 +50,7 @@ export default function Page() {
       <p>A few habits help. Go out early, when the sites open. Do the famous places on weekdays if you can. Keep one afternoon free for the house. Edakkal Caves has a cap of 1,920 visitors a day, which is often reached by afternoon, and it is closed on Mondays, so 28 December 2026 is not an option there.</p>
 
       <h2>The roads in December</h2>
-      <p>Most people from Kozhikode and the Kerala side come up the Thamarassery churam, the 14 km ghat road with nine hairpin bends from Adivaram to Lakkidi. On holiday rush days it has backed up for hours. Since June 2026 multi-axle heavy vehicles have been barred from it between 6 AM and 8 PM, and widening work has been under way on some bends, so check the latest before you set off. Parking at Lakkidi viewpoint has been banned since August 2025.</p>
+      <p>Most people from Kozhikode and the Kerala side come up the Thamarassery churam, the 14 km ghat road with nine hairpin bends from Adivaram to Lakkidi. On holiday rush days it has backed up for hours. Multi-axle heavy vehicles have been barred from it in the daytime since June 2026, with the hours extended to 6 AM to 10 PM in late December, and widening work has been under way on some bends, so check the latest before you set off. Parking at Lakkidi viewpoint has been banned since August 2025.</p>
       <p>From Bengaluru and Mysuru, the Bandipur forest stretch of NH 766 is closed to private vehicles from 9 PM to 6 AM, holidays included. Leave early enough to clear it in daylight. Our <a href="/bangalore-to-wayanad/">Bangalore to Wayanad</a> and <a href="/calicut-to-wayanad/">Calicut to Wayanad</a> guides cover both routes.</p>
 
       <h2>What to do in December</h2>

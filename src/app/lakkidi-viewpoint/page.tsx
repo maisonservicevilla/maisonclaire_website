@@ -47,6 +47,8 @@ export default function Page() {
         ['/wayanad-travel-update/', 'Wayanad travel update'],
       ]}
       stay="20 km on from Lakkidi, so the viewpoint is your welcome to Wayanad on the drive in."
+      offer={{ before: 'Heading on to Meppadi? Maison Claire, 20 km away, is a', href: '/weekend-villa-wayanad/', link: 'weekend villa in Wayanad', after: ' with a private pool.' }}
+      updated={['2026-12-29', '29 December 2026']}
       next={{ href: '/pookode-lake/', title: 'Pookode Lake', img: 'place-lakkidi' }}
       about={{ '@type': 'TouristAttraction', name: 'Lakkidi Viewpoint', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What you see from Lakkidi</h2>
@@ -63,7 +65,7 @@ export default function Page() {
       </ul>
 
       <h2>Traffic on the ghat road</h2>
-      <p>The churam is a busy national highway, not a quiet scenic drive. Since 3 June 2026, multi-axle heavy vehicles have been barred from the ghat between 6 AM and 8 PM, and the National Highways Authority began widening the sixth, seventh and eighth bends. We do not know how far that work has gone, so allow extra time. On holiday weekends the climb can crawl for hours: Onmanorama reported long jams during the Onam rush in August 2026. Driving up in the morning on a weekday is usually the easiest.</p>
+      <p>The churam is a busy national highway, not a quiet scenic drive. Since 3 June 2026, multi-axle heavy vehicles have been barred from the ghat in the daytime (6 AM to 10 PM as of late December 2026), and the National Highways Authority began widening the sixth, seventh and eighth bends. We do not know how far that work has gone, so allow extra time. On holiday weekends the climb can crawl for hours: Onmanorama reported long jams during the Onam rush in August 2026. Driving up in the morning on a weekday is usually the easiest.</p>
       <p>During heavy-rain alerts, the authorities can stop traffic on the ghat altogether. Check our <a href="/wayanad-travel-update/">Wayanad travel update</a> and local news before you set off, and see <a href="/calicut-to-wayanad/">Calicut to Wayanad</a> for the full drive.</p>
 
       <h2>The Chain Tree and Pookode Lake</h2>

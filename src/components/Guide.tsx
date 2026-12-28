@@ -1,3 +1,4 @@
+import { Children, isValidElement } from 'react';
 import { SITE_URL } from '@/content/site';
 import { articleSchema } from '@/lib/meta';
 import { Header } from './Chrome';
@@ -20,10 +21,16 @@ export function Guide(p: {
   related?: [string, string][];
   /** One line for the villa card in the side column, e.g. "8 km from the Chembra trek office". */
   stay?: string;
+  /** Short villa note after the first section: [sentence before the link, link, link text, sentence after]. */
+  offer?: { before: string; href: string; link: string; after: string };
   /** Override the last-checked date: [ISO date, display text]. */
   updated?: [string, string];
 }) {
   const [upIso, upText] = p.updated || [UPDATED, UPDATED_TEXT];
+  // The villa note sits before the second heading, so the reader's question is answered first.
+  const body = Children.toArray(p.children);
+  const heads = body.flatMap((c, i) => (isValidElement(c) && c.type === 'h2' ? [i] : []));
+  const cut = p.offer ? (heads[1] ?? body.length) : 0;
   return (
     <>
       <Header current={p.path} />
@@ -32,7 +39,8 @@ export function Guide(p: {
         <figure className="wrap"><div className="ph ratio-wide"><Img name={p.img} alt={p.imgAlt} priority sizes="(min-width: 1320px) 1272px, 100vw" /></div>{p.imgCaption && <figcaption className="small">{p.imgCaption}</figcaption>}</figure>
         <section className="wrap section--tight">
           <div className="g12">
-            <article className="c-1-7 prose" style={{ maxWidth: 'none' }}>{p.children}
+            <article className="c-1-7 prose" style={{ maxWidth: 'none' }}>
+              {p.offer ? <>{body.slice(0, cut)}<VillaNote {...p.offer} />{body.slice(cut)}</> : p.children}
               {p.sources && p.sources.length > 0 && (
                 <div className="sources">
                   <p className="cap cap--muted">Sources</p>
@@ -65,6 +73,15 @@ export function Guide(p: {
       </main>
       <JsonLd data={articleSchema(p.path, p.headline, p.description, p.img, upIso, p.about)} />
     </>
+  );
+}
+
+/** One line inside a guide with a link to the villa page that fits this reader. The card beside the guide has the buttons. */
+export function VillaNote({ before, href, link, after }: { before: string; href: string; link: string; after: string }) {
+  return (
+    <aside className="vnote" aria-label="Where to stay">
+      <p className="vnote__t">{before} <a href={href}>{link}</a>{after}</p>
+    </aside>
   );
 }
 
