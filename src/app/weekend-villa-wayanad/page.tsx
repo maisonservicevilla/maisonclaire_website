@@ -17,7 +17,7 @@ export default function Page() {
   return (
     <Landing path="/weekend-villa-wayanad/" crumb="Weekend getaways" heroImg="terrace-view" heroAlt="The terrace looking over the trees to the hills"
       title={<>A weekend villa in Wayanad, <em>two slow days</em></>}
-      facts={['Private pool', 'Hill views', 'Self check-in', 'Meppadi']}
+      facts={['Private pool', 'Hill views', 'Self check-in', 'Wayanad']}
       lead={<>Arrive on Friday evening, let yourselves in, and don't drive anywhere until Sunday. <em>That is the whole plan</em>, if you want it to be.</>}
       module={
         <section className="section wrap" style={{ paddingTop: 0 }}>

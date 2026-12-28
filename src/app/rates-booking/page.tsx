@@ -8,7 +8,7 @@ import { InShort } from '@/components/Sections';
 import { PriceTable } from '@/components/Prices';
 
 export const metadata = meta('/rates-booking/', 'Book a 4 Bedroom Villa in Wayanad | Rates & Live Dates',
-  'See live dates and the price for the whole of Maison Claire, a 4-bedroom private pool villa in Meppadi, Wayanad. One price for the villa, up to 12 guests.', { image: 'exterior-day' });
+  'See live dates and the price for the whole of Maison Claire, a 4-bedroom private pool villa in Wayanad. One price for the villa, up to 12 guests.', { image: 'exterior-day' });
 
 const faqs: QA[] = [
   { q: 'Is the price for the whole villa?', a: <p>Yes. You get one total for the whole house, based on your dates and number of guests, up to {site.maxGuests}. The booking window shows the exact total, with any taxes, before you confirm.</p>, text: `Yes. You get one total for the whole house, based on your dates and number of guests, up to ${site.maxGuests}. The booking window shows the exact total, with any taxes, before you confirm.` },

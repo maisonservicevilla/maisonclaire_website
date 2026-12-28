@@ -12,7 +12,7 @@ export default function Page() {
       img="place-kanthanpara" imgAlt="Kanthanpara Falls pouring over wide rock shelves into a pool" imgCaption={<>Kanthanpara Falls, 10 km from the villa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wayanad_-_Kanthanpara_Waterfalls_-_1.jpg" target="_blank" rel="noopener">Ingo Mehling</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a></>}
       aside={<FactBox rows={[['From the villa', '10 km'], ['Height', 'About 30 m'], ['Walk', 'Short, from the road'], ['Entry', 'Small fee'], ['Reported hours', 'About 9 AM to 4:30 PM']]} />}
       sources={[['Backpackers United: Kanthanpara Waterfalls', 'https://backpackersunited.in/destinations/wayanad/attraction/kanthanpara-waterfalls'], ['Kerala Tourism: Kanthanpara Waterfalls video', 'https://www.keralatourism.org/video-gallery/kanthanpara-waterfalls/1076']]}
-      offer={{ before: 'Staying nearby? Maison Claire, 10 km away, is a', href: '/private-pool-villa-meppadi/', link: 'private pool villa in Meppadi', after: '.' }}
+      offer={{ before: 'Staying nearby? Maison Claire, 10 km away, is a', href: '/villa-for-rent-in-wayanad/', link: 'villa for rent in Wayanad', after: '.' }}
       next={{ href: '/location/', title: 'Location', img: 'exterior-day' }}
       about={{ '@type': 'TouristAttraction', name: 'Kanthanpara Waterfalls', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What to expect</h2>

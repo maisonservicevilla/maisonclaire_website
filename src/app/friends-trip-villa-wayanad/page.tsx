@@ -13,7 +13,7 @@ const days: [string, string, React.ReactNode][] = [
 ];
 
 export const metadata = meta('/friends-trip-villa-wayanad/', 'Villa for Friends in Wayanad | Private Pool, Whole House',
-  'Planning a Wayanad trip with friends? A villa for a group of friends in Meppadi: four king rooms with bathrooms, three lounges and a private pool.', { image: 'living-teal' });
+  'Planning a Wayanad trip with friends? A villa for a group of friends: four king rooms with bathrooms, three lounges and a private pool.', { image: 'living-teal' });
 
 export default function Page() {
   return (

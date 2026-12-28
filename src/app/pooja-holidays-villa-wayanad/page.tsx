@@ -20,7 +20,7 @@ export default function Page() {
     <Landing path="/pooja-holidays-villa-wayanad/" crumb="Pooja & Dasara" heroImg="balcony-view" heroAlt="Two chairs on a bedroom balcony facing the mountains"
       title={<>A Pooja holidays villa in Wayanad, <em>as the hills clear</em></>}
       facts={['October 2027', 'Whole villa', 'Private pool', '145 km from Mysuru']}
-      lead={<>October is when the monsoon eases and the trekking season opens. For the Pooja holidays, or the Dasara break if you are coming from Karnataka, Maison Claire gives one group a whole house in Meppadi, <em>with a private pool and Chembra Peak in view</em>.</>}
+      lead={<>October is when the monsoon eases and the trekking season opens. For the Pooja holidays, or the Dasara break if you are coming from Karnataka, Maison Claire gives one group a whole house in Wayanad, <em>with a private pool and Chembra Peak in view</em>.</>}
       module={
         <section className="section--tight band-mist">
           <div className="wrap g12">

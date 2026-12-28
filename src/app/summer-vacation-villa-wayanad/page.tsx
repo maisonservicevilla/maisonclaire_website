@@ -13,14 +13,14 @@ const dates: [string, string, string][] = [
 ];
 
 export const metadata = meta('/summer-vacation-villa-wayanad/', 'Summer Vacation Villa in Wayanad for Families 2027',
-  'A summer vacation villa in Wayanad for one family: private pool, 4 AC bedrooms and a kitchen in Meppadi. 2027 holiday dates, weather and a day plan.', { image: 'pool-infinity-mountain' });
+  'A summer vacation villa in Wayanad for one family: private pool, 4 AC bedrooms and a kitchen. 2027 holiday dates, weather and a day plan.', { image: 'pool-infinity-mountain' });
 
 export default function Page() {
   return (
     <Landing path="/summer-vacation-villa-wayanad/" crumb="Summer holidays" heroImg="pool-infinity-mountain" heroAlt="Infinity pool at Maison Claire facing the Wayanad hills in morning light"
       title={<>A summer vacation villa in Wayanad, <em>with a pool of your own</em></>}
       facts={['April and May', 'Private pool', '4 AC bedrooms', `Up to ${site.maxGuests} guests`]}
-      lead={<>For the April and May school holidays, Maison Claire gives one family the whole house: a private infinity pool, four air-conditioned bedrooms and a kitchen in the hills of Meppadi. Go out early, <em>rest through the midday heat, swim later</em>, and eat dinner together.</>}
+      lead={<>For the April and May school holidays, Maison Claire gives one family the whole house: a private infinity pool, four air-conditioned bedrooms and a kitchen in the hills of Wayanad. Go out early, <em>rest through the midday heat, swim later</em>, and eat dinner together.</>}
       module={
         <section className="section--tight band-mist">
           <div className="wrap g12">

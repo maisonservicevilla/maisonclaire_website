@@ -25,7 +25,7 @@ export default function Page() {
       ]}
       related={[['/how-to-reach-wayanad/', 'How to reach Wayanad'], ['/calicut-to-wayanad/', 'Calicut to Wayanad'], ['/kochi-to-wayanad/', 'Kochi to Wayanad'], ['/ooty-to-wayanad/', 'Ooty to Wayanad'], ['/friends-trip-villa-wayanad/', 'A villa for a friends trip'], ['/meppadi/', 'About Meppadi']]}
       stay="On the Meppadi side of Wayanad, the first area you reach from the Nadukani ghat."
-      offer={{ before: 'The Nilambur road brings you to our side of the hills. Maison Claire is a', href: '/private-pool-villa-meppadi/', link: 'private pool villa in Meppadi', after: ' for one family or group.' }}
+      offer={{ before: 'The Nilambur road brings you to our side of the hills. Maison Claire is a', href: '/villa-for-rent-in-wayanad/', link: 'villa for rent in Wayanad', after: ' for one family or group.' }}
       next={{ href: '/meppadi/', title: 'Meppadi', img: 'exterior-path' }}
       updated={['2026-11-22', '22 November 2026']}
       about={{ '@type': 'Trip', name: 'Malappuram to Wayanad by road' }}>

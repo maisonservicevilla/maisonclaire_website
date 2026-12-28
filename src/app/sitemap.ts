@@ -40,7 +40,7 @@ const pages: [string, number, string][] = [
   ['/monsoon-in-wayanad/', 0.6, phase3],
   ['/wayanad-3-day-itinerary/', 0.6, phase2],
   ['/wayanad-with-kids/', 0.6, phase2],
-  ['/private-pool-villa-meppadi/', 0.8, phase3],
+  ['/villa-for-rent-in-wayanad/', 0.8, phase3],
   ['/summer-vacation-villa-wayanad/', 0.8, phase3],
   ['/eid-holiday-villa-wayanad/', 0.7, phase3],
   ['/onam-holiday-villa-wayanad/', 0.7, phase3],

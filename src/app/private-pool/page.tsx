@@ -6,8 +6,8 @@ import { Crumbs, Faq, NextChapter, type QA } from '@/components/Bits';
 import { BookingBand, PhotoHero } from '@/components/Sections';
 import { InShort } from '@/components/Sections';
 
-export const metadata = meta('/private-pool/', 'Villa with Private Pool in Wayanad | Maison Claire, Meppadi',
-  'A private infinity pool facing the Wayanad hills, only for your group and lit at night. Book the whole 4-bedroom villa in Meppadi.', { image: 'pool-dusk' });
+export const metadata = meta('/private-pool/', 'Villa with Private Pool in Wayanad | Maison Claire',
+  'A private infinity pool facing the Wayanad hills, only for your group and lit at night. Book the whole 4-bedroom villa near Chembra Peak.', { image: 'pool-dusk' });
 
 const faqs: QA[] = [
   { q: 'Is this a private pool villa for family trips with grandparents too?', a: <p>Yes. Two of the four bedrooms are on the ground floor, so older relatives can stay close to the pool and the garden without using the stairs.</p>, text: 'Yes. Two of the four bedrooms are on the ground floor, so older relatives can stay close to the pool and the garden without using the stairs.' },
@@ -24,7 +24,7 @@ export default function Page() {
         <PhotoHero img="pool-dusk" alt="Turquoise infinity pool at dusk with layered hills and a pink sky"
           kicker={<Crumbs items={[['/private-pool/', 'The pool']]} />}
           title={<>A private infinity pool in Wayanad, <em>facing the hills</em></>}
-          facts={['Your group only', 'Infinity edge', 'Lit after dark', 'Meppadi, Wayanad']} />
+          facts={['Your group only', 'Infinity edge', 'Lit after dark', 'Wayanad, Kerala']} />
 
         <section className="section wrap">
           <div className="chapter">

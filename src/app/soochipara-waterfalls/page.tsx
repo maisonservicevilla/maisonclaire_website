@@ -46,7 +46,7 @@ export default function Page() {
         ['/monsoon-in-wayanad/', 'Wayanad in the monsoon'],
       ]}
       stay="15 km from Soochipara, so you can be at the gate when it opens."
-      offer={{ before: 'Staying nearby? Maison Claire, 15 km away, is a', href: '/private-pool-villa-meppadi/', link: 'private pool villa in Meppadi', after: '.' }}
+      offer={{ before: 'Staying nearby? Maison Claire, 15 km away, is a', href: '/villa-for-rent-in-wayanad/', link: 'villa for rent in Wayanad', after: '.' }}
       next={{ href: '/kanthanpara-waterfalls/', title: 'Kanthanpara Falls', img: 'place-kanthanpara' }}
       about={{ '@type': 'TouristAttraction', name: 'Soochipara Waterfalls', address: { '@type': 'PostalAddress', addressRegion: 'Wayanad, Kerala', addressCountry: 'IN' } }}>
       <h2>What you will see</h2>

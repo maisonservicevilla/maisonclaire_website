@@ -5,7 +5,7 @@ import { Crumbs, NextChapter } from '@/components/Bits';
 import { BookingBand, TitleBlock } from '@/components/Sections';
 
 export const metadata = meta('/living-spaces/', 'Villa with Multiple Living Rooms in Wayanad | Maison Claire',
-  'Three separate lounges and a terrace with mountain views: room for a big family or group to be together, or apart, at Maison Claire in Meppadi, Wayanad.', { image: 'living-warm' });
+  'Three separate lounges and a terrace with mountain views: room for a big family or group to be together, or apart, at Maison Claire in Wayanad.', { image: 'living-warm' });
 
 export default function Page() {
   return (

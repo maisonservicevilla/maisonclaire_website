@@ -9,8 +9,8 @@ import { InShort } from '@/components/Sections';
 
 export const metadata = meta(
   '/',
-  'Private Pool Villa in Wayanad | Maison Claire, Meppadi',
-  'Maison Claire is a private pool villa in Meppadi, Wayanad: 4 AC king bedrooms, an infinity pool facing the hills, up to 12 guests.',
+  'Private Pool Villa in Wayanad | Maison Claire',
+  'Maison Claire is a private pool villa in Wayanad, Kerala: 4 AC king bedrooms, an infinity pool facing the hills, up to 12 guests.',
 );
 
 const faqs: QA[] = [
@@ -37,7 +37,7 @@ export default function Home() {
             </div>
           </div>
           <div className="wrap hero__body" style={{ paddingTop: 120 }}>
-            <p className="cap" style={{ color: 'var(--linen)', marginBottom: 18 }}>Private villa · Meppadi · Kerala</p>
+            <p className="cap" style={{ color: 'var(--linen)', marginBottom: 18 }}>Private villa · Wayanad · Kerala</p>
             <h1 className="d1">A private pool villa in Wayanad, <em>facing the hills</em></h1>
             <div className="hero__ctas">
               <BookButton className="btn btn--light">Check dates</BookButton>
@@ -51,7 +51,7 @@ export default function Home() {
               <span className="cap">{site.bedrooms} king bedrooms</span>
               <span className="cap">Private infinity pool</span>
               <span className="cap">Up to {site.maxGuests} guests</span>
-              <span className="cap">Meppadi, Wayanad</span>
+              <span className="cap">Wayanad, Kerala</span>
             </div>
           </div>
         </section>
@@ -65,7 +65,7 @@ export default function Home() {
           <Chapter n="01" label="The house">
             <h2 className="sr-only">The whole villa, just for your group</h2>
             <p className="d3">
-              Maison Claire is a two-storey villa in the hills of Meppadi. You book <em>the whole house</em>: four king bedrooms, three lounges,
+              Maison Claire is a two-storey villa in the hills of Wayanad. You book <em>the whole house</em>: four king bedrooms, three lounges,
               a full kitchen and an infinity pool that looks straight out at the mountains. A four-bedroom holiday home in Wayanad, rented whole.
             </p>
             <p style={{ marginTop: 32 }}><a className="textlink" href="/the-villa/">Walk through the house →</a></p>
@@ -94,7 +94,7 @@ export default function Home() {
         </section>
 
         <InShort>
-          <p>Maison Claire is an entire villa for rent in Meppadi, Wayanad, let to one group at a time. You get the pool, the kitchen and all three lounges to yourselves, and nobody else stays while you are here. It suits families and friends who want a quiet house in the hills rather than a hotel corridor.</p>
+          <p>Maison Claire is an entire villa for rent in Wayanad, Kerala, let to one group at a time. You get the pool, the kitchen and all three lounges to yourselves, and nobody else stays while you are here. It suits families and friends who want a quiet house in the hills rather than a hotel corridor.</p>
         </InShort>
 
         {/* 02 INSIDE */}
@@ -166,7 +166,7 @@ export default function Home() {
         <nav className="wrap related" aria-labelledby="ways">
           <p id="ways" className="cap cap--pool">More ways to stay</p>
           <ul className="x">
-            {([['/villa-for-12-guests-wayanad/', 'A villa for 10 to 12 people'], ['/private-pool-villa-meppadi/', 'Private pool villa in Meppadi'], ['/celebration-villa-wayanad/', 'Birthdays and anniversaries'], ['/corporate-offsite-villa-wayanad/', 'Team outings'], ['/summer-vacation-villa-wayanad/', 'Summer holidays 2027'], ['/the-villa/#three-bedrooms', 'Three-bedroom option']] as [string, string][]).map(([h, t]) => <li key={h}><a href={h}>{t} <span aria-hidden="true">→</span></a></li>)}
+            {([['/villa-for-12-guests-wayanad/', 'A villa for 10 to 12 people'], ['/villa-for-rent-in-wayanad/', 'Rent the entire villa'], ['/celebration-villa-wayanad/', 'Birthdays and anniversaries'], ['/corporate-offsite-villa-wayanad/', 'Team outings'], ['/summer-vacation-villa-wayanad/', 'Summer holidays 2027'], ['/the-villa/#three-bedrooms', 'Three-bedroom option']] as [string, string][]).map(([h, t]) => <li key={h}><a href={h}>{t} <span aria-hidden="true">→</span></a></li>)}
           </ul>
         </nav>
 

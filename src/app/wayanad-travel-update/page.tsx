@@ -21,7 +21,7 @@ export default function Page() {
         ['Onmanorama: Wayanad tourism faces Onam slump (8 Sep 2026)', 'https://www.onmanorama.com/news/kerala/2026/09/08/wayanad-tourism-faces-onam-slump-calls-grow-for-new-intiatives-and-fewer-blanket-restrictions.html'],
         ['Kerala Tourism: Brand Wayanad', 'https://www.keralatourism.org/brand-wayanad/launch'],
       ]}
-      offer={{ before: 'Staying near Meppadi? Maison Claire is a', href: '/private-pool-villa-meppadi/', link: 'private pool villa in Meppadi', after: ' for one family or group.' }}
+      offer={{ before: 'Planning a stay? Maison Claire is a', href: '/villa-for-rent-in-wayanad/', link: 'villa for rent in Wayanad', after: ' for one family or group.' }}
       next={{ href: '/things-to-do-near-meppadi/', title: 'Things to do', img: 'pool-view-portrait' }}>
       <h2>The short answer</h2>
       <p>Yes, Wayanad is open to visitors. It is peak season, with dry days and cold nights. In late December 2026 the main thing to plan around is traffic on the Thamarassery ghat road from Kozhikode. In the rainy months, watch the weather alert on the day you travel.</p>

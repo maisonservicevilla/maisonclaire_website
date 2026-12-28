@@ -13,7 +13,7 @@ const days: [string, string, string][] = [
 ];
 
 export const metadata = meta('/onam-holiday-villa-wayanad/', 'Onam Holiday Villa in Wayanad 2027 | Family Stay, Pool',
-  'An Onam holiday villa in Wayanad for one family: cook your own sadya and swim in a private pool in Meppadi. 2027 Onam dates, rain and road advice.', { image: 'dining-staircase' });
+  'An Onam holiday villa in Wayanad for one family: cook your own sadya and swim in a private pool. 2027 Onam dates, rain and road advice.', { image: 'dining-staircase' });
 
 export default function Page() {
   return (

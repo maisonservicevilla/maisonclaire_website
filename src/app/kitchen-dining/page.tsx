@@ -5,8 +5,8 @@ import { Crumbs, NextChapter } from '@/components/Bits';
 import { BookingBand, TitleBlock } from '@/components/Sections';
 import { InShort } from '@/components/Sections';
 
-export const metadata = meta('/kitchen-dining/', 'Self Catering Villa in Wayanad | Full Kitchen, Meppadi',
-  'Cook your own meals at Maison Claire, a self catering villa in Meppadi, Wayanad: a full kitchen with fridge, hob and microwave, and a table for eight.', { image: 'kitchen-evening' });
+export const metadata = meta('/kitchen-dining/', 'Self Catering Villa in Wayanad | Full Kitchen & Dining',
+  'Cook your own meals at Maison Claire, a self catering villa in Wayanad: a full kitchen with fridge, hob and microwave, and a table for eight.', { image: 'kitchen-evening' });
 
 export default function Page() {
   return (

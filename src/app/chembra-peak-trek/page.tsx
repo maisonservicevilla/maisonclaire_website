@@ -78,7 +78,7 @@ export default function Page() {
 
       <h2>Staying close to the trek</h2>
       <p>Maison Claire is 12 km from Chembra, in Meppadi. Two of its four bedrooms look towards Chembra Peak, so you wake up facing the hill you walked. It is rented whole to one group, and being this close means you can reach the base camp counter soon after it opens. Look for a free morning in the booking window, or WhatsApp us if you want help planning the trek day.</p>
-      <p>After a morning on the open hillside, your own pool is a short drive away. See the <a href="/private-pool-villa-meppadi/">pool villa in Meppadi</a>.</p>
+      <p>After a morning on the open hillside, your own pool is a short drive away. See the <a href="/villa-for-rent-in-wayanad/">whole villa for rent in Wayanad</a>.</p>
     </Guide>
   );
 }

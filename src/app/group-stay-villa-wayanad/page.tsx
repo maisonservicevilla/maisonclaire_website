@@ -3,7 +3,7 @@ import { meta } from '@/lib/meta';
 import { Landing } from '@/components/Landing';
 
 export const metadata = meta('/group-stay-villa-wayanad/', 'Group Stay Villa in Wayanad | 8 to 12 Guests, Private Pool',
-  'A private villa for groups in Meppadi, Wayanad: four king bedrooms, three lounges, a private pool and a kitchen. For friends and family, up to 12 guests.', { image: 'terrace-view' });
+  'A private villa for groups in Wayanad: four king bedrooms, three lounges, a private pool and a kitchen. For friends and family, up to 12 guests.', { image: 'terrace-view' });
 
 export default function Page() {
   return (
@@ -31,7 +31,7 @@ export default function Page() {
         { id: 'two-families', title: <>Two families, <em>one villa</em></>, body: <><p>Four bedrooms split neatly between two families. Take a floor each: two king bedrooms with their own bathrooms on the ground floor, two upstairs. Grandparents usually prefer downstairs.</p><p>There are three lounges, so one family’s bedtime does not end the other family’s evening. You share the kitchen, the pool and the table for eight, and nobody else is in the house. For more on travelling with children and parents, see the <a href="/family-holiday-villa-wayanad/">family page</a>.</p></> },
         { id: 'eight-people', title: <>Eight people, <em>four rooms</em></>, body: <p>For 8 people the villa needs no extra beds: two to a room, a bathroom for each room and a seat for everyone at the table. If there are 10 or 12 of you, the <a href="/villa-for-12-guests-wayanad/">sleeping plan for bigger groups</a> shows who goes where. A group of six can ask for the <a href="/the-villa/#three-bedrooms">three-bedroom option</a>.</p> },
       ]}
-      plan2={<p>Friends book the whole villa as a group villa rental: four king bedrooms, three lounges and the pool for 8 people, or up to 12 with an extra guest in each room. It is a private villa for groups in Meppadi, so nobody else shares the house or the pool.</p>}
+      plan2={<p>Friends book the whole villa as a group villa rental: four king bedrooms, three lounges and the pool for 8 people, or up to 12 with an extra guest in each room. It is a private villa for groups in Wayanad, so nobody else shares the house or the pool.</p>}
       faqs={[
     { q: 'Is it a good villa for group stay in Wayanad?', a: <p>Yes. You book the whole house, so it works as an exclusive villa for group holidays: no other guests, no reception desk and the pool to yourselves. As a private villa for group accommodation it sleeps 8, or up to 12.</p>, text: 'Yes. You book the whole house, so it works as an exclusive villa for group holidays: no other guests, no reception desk and the pool to yourselves. As a private villa for group accommodation it sleeps 8, or up to 12.' },
         { q: 'Can two families share the villa?', a: <p>Yes. Each family can have a floor: two king bedrooms with bathrooms downstairs and two upstairs. The pool, kitchen and three lounges are shared between you, and no one else stays.</p>, text: 'Yes. Each family can have a floor: two king bedrooms with bathrooms downstairs and two upstairs. The pool, kitchen and three lounges are shared between the two families, and no one else stays.' },

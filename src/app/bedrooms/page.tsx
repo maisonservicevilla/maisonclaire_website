@@ -6,7 +6,7 @@ import { Crumbs, NextChapter } from '@/components/Bits';
 import { BookingBand, TitleBlock } from '@/components/Sections';
 
 export const metadata = meta('/bedrooms/', `Villa with ${site.ac ? 'AC' : 'King'} Bedrooms in Wayanad | Maison Claire`,
-  `A villa with four ${site.ac ? 'air-conditioned' : 'king'} bedrooms in Meppadi, Wayanad: king beds, own bathrooms, two facing Chembra Peak. Up to 12 guests.`, { image: 'bedroom-mountain-view' });
+  `A villa with four ${site.ac ? 'air-conditioned' : 'king'} bedrooms in Wayanad: king beds, own bathrooms, two facing Chembra Peak. Up to 12 guests.`, { image: 'bedroom-mountain-view' });
 
 const looks = [
   { img: 'bedroom-mountain-view', alt: 'Bedroom with a king bed and glass doors to a balcony facing the mountains', h: 'The peak view', t: 'Two of the bedrooms look straight out at Chembra Peak.' },

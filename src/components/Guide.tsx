@@ -68,7 +68,7 @@ export function Guide(p: {
             <ul className="x">{p.related.map(([h, t]) => <li key={h}><a href={h}>{t} <span aria-hidden="true">→</span></a></li>)}</ul>
           </nav>
         )}
-        <BookingBand title="Stay close by" text="Maison Claire is a private four-bedroom pool villa in Meppadi. Check your dates." />
+        <BookingBand title="Stay close by" text="Maison Claire is a private four-bedroom pool villa in Wayanad. Check your dates." />
         <NextChapter href={p.next.href} title={p.next.title} img={p.next.img} />
       </main>
       <JsonLd data={articleSchema(p.path, p.headline, p.description, p.img, upIso, p.about)} />
@@ -90,7 +90,7 @@ export function StayCard({ line }: { line?: string }) {
   return (
     <div className="stay-card">
       <p className="cap cap--pool">Where to stay</p>
-      <p className="stay-card__t">Maison Claire, a private 4-bedroom pool villa in Meppadi</p>
+      <p className="stay-card__t">Maison Claire, a private 4-bedroom pool villa in Wayanad</p>
       <p className="small">{line || 'Booked whole, for one group of up to 12.'}</p>
       <BookButton className="btn btn--dark">Check dates</BookButton>
       <ContactLinks compact />

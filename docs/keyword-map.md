@@ -29,7 +29,7 @@ Matching ignores capitals, hyphens, plurals and the words "a/an/the" (search eng
 | `/things-to-do-near-meppadi/` | things to do near Meppadi |
 | `/900-kandi-glass-bridge/` | stay near 900 Kandi glass bridge |
 | `/kanthanpara-waterfalls/` | villa near Kanthanpara waterfalls |
-| `/private-pool-villa-meppadi/` | private pool villa in Meppadi, Wayanad |
+| `/villa-for-rent-in-wayanad/` | villa for rent in Wayanad; entire villa for rent in Wayanad |
 | `/summer-vacation-villa-wayanad/` | summer vacation villa in Wayanad for family |
 | `/eid-holiday-villa-wayanad/` | Eid holiday villa in Wayanad |
 | `/onam-holiday-villa-wayanad/` | Onam holiday villa in Wayanad |

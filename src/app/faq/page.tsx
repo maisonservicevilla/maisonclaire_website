@@ -4,7 +4,7 @@ import { Header } from '@/components/Chrome';
 import { Crumbs, Faq, NextChapter, type QA } from '@/components/Bits';
 import { BookingBand, TitleBlock } from '@/components/Sections';
 
-export const metadata = meta('/faq/', 'Wayanad Villa FAQ | Maison Claire Service Villa, Meppadi',
+export const metadata = meta('/faq/', 'Wayanad Villa FAQ | Maison Claire Service Villa',
   'Answers about Maison Claire, Meppadi, Wayanad: guests, bedrooms, the private pool, kitchen, check-out, booking and getting here.');
 
 const T = (q: string, text: string, a?: React.ReactNode): QA => ({ q, text, a: a || <p>{text}</p> });

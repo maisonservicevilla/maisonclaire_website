@@ -26,7 +26,7 @@ export default function Page() {
       <figure style={{ marginTop: 40 }}><div className="ph ratio-32"><Img name="exterior-pool" alt="The private pool beside the villa in Meppadi" sizes="(min-width: 900px) 56vw, 100vw" /></div><figcaption className="small">The pool at Maison Claire.</figcaption></figure>
       <h2>A private villa in Meppadi</h2>
       <p>Maison Claire is a {site.bedrooms}-bedroom service villa in the hills around Meppadi. You rent the whole house: four king bedrooms with attached bathrooms, three lounges, a full kitchen and a private infinity pool facing the mountains. It sleeps {site.sleeps}, or up to {site.maxGuests} with an extra guest in each room, which suits families and groups who would otherwise need several hotel rooms.</p>
-      <p>Restaurants are about 200 m from the villa, and there is a medical college about 3 km away. See the <a href="/private-pool-villa-meppadi/">private pool villa in Meppadi</a> or <a href="/rates-booking/">check your dates</a>.</p>
+      <p>Restaurants are about 200 m from the villa, and there is a medical college about 3 km away. See the <a href="/villa-for-rent-in-wayanad/">whole villa for rent in Wayanad</a> or <a href="/rates-booking/">check your dates</a>.</p>
 
       <h2>A note on 2024</h2>
       <p>In July 2024 a landslide hit Mundakkai and Chooralmala, villages in the hills of Meppadi panchayat. Wayanad's tourism has reopened since. For current road and weather notes, read the <a href="/wayanad-travel-update/">Wayanad travel update</a>.</p>

@@ -13,8 +13,8 @@ const rooms: [string, number, number, number][] = [
   ['Upstairs, room 4', 2, 2, 3],
 ];
 
-export const metadata = meta('/villa-for-12-guests-wayanad/', 'Villa for 12 People in Wayanad | 4 BHK Villa, Meppadi',
-  'A villa for 12 people in Wayanad: a 4 BHK villa in Meppadi rented as an entire property. Four king rooms sleep 8, or 12 with an extra guest per room.', { image: 'exterior-pool' });
+export const metadata = meta('/villa-for-12-guests-wayanad/', 'Villa for 12 People in Wayanad | 4 BHK Villa with Pool',
+  'A villa for 12 people in Wayanad: a 4 BHK villa rented as an entire property. Four king rooms sleep 8, or 12 with an extra guest per room.', { image: 'exterior-pool' });
 
 export default function Page() {
   return (
@@ -50,7 +50,7 @@ export default function Page() {
       plan2={<p>Maison Claire is a 4 BHK villa in Wayanad rented as an entire property: four bedrooms, four bathrooms, three lounges, a kitchen and a private pool. As a big family villa in Kerala it takes up to {site.maxGuests} people. Once you have a head count, see live dates and the whole-villa price for that number on <a href="/rates-booking/">rates and booking</a>.</p>}
       faqs={[
         qa('Can 12 people stay at the villa?', `Yes. The four king bedrooms sleep ${site.sleeps}, two to a room, and each room takes one extra guest, so the villa sleeps up to ${site.maxGuests}.`),
-        qa('Which villa in Wayanad is good for 10 people with a private pool?', 'Maison Claire in Meppadi sleeps 10 in four king bedrooms with four bathrooms: two rooms take three guests and two rooms take two. The private pool, kitchen and three lounges are only for your group.'),
+        qa('Which villa in Wayanad is good for 10 people with a private pool?', 'Maison Claire sleeps 10 in four king bedrooms with four bathrooms: two rooms take three guests and two rooms take two. The private pool, kitchen and three lounges are only for your group.'),
         qa('How are the extra guests arranged?', 'Extra guests are arranged when you book. Enter your full group size in the booking window and tell us who is sharing which room.'),
         qa('Is Maison Claire a 4 BHK villa?', 'Yes. It has four king bedrooms, each with an attached bathroom and air-conditioning, plus three lounges, a full kitchen, a dining table for eight and a private pool.'),
         qa('Do we get the entire property?', 'Yes. The villa is rented whole to one group at a time, including the pool, garden and terrace.'),

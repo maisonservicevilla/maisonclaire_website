@@ -7,7 +7,7 @@ import { BookingBand, TitleBlock } from '@/components/Sections';
 import { InShort } from '@/components/Sections';
 
 export const metadata = meta('/the-villa/', '4 Bedroom Villa in Wayanad with Private Pool | Maison Claire',
-  'A two-storey, 4-bedroom holiday home in Meppadi, Wayanad: king beds, attached baths, three lounges, a full kitchen and a private pool.', { image: 'exterior-day' });
+  'A two-storey, 4-bedroom holiday home in Wayanad, Kerala: king beds, attached baths, three lounges, a full kitchen and a private pool.', { image: 'exterior-day' });
 
 const faqs: QA[] = [
   { q: 'What is a service villa in Wayanad?', text: 'A service villa is a furnished house rented whole to guests, rather than a room in a hotel or in the owner\u2019s home. At Maison Claire, one group has all four bedrooms, the kitchen, the lounges and the private pool. Check-in is by door keypad, and the owner is on WhatsApp.', a: <p>A service villa is a furnished house rented whole to guests, rather than a room in a hotel or in the owner’s home. At Maison Claire, one group has all four bedrooms, the kitchen, the lounges and the private pool. Check-in is by door keypad, and the owner is on WhatsApp.</p> },
@@ -22,7 +22,7 @@ export default function Page() {
       <main id="main">
         <TitleBlock
           crumbs={<Crumbs items={[['/the-villa/', 'The villa']]} />}
-          title={<>A four-bedroom villa with a private pool, <em>in Meppadi, Wayanad</em></>}
+          title={<>A four-bedroom villa in Wayanad, <em>with a private pool</em></>}
           intro={<p>Two floors. Four king bedrooms, each with its own bathroom, two on each floor. Three lounges, a full kitchen and the pool. All of it is for your group alone.</p>}
         />
         <div className="wrap"><div className="ph ratio-wide"><Img name="exterior-day" alt="The two-storey white villa with a stone path through the garden" priority sizes="(min-width: 1320px) 1272px, 100vw" /></div></div>
@@ -60,7 +60,7 @@ export default function Page() {
         </section>
 
         <InShort>
-          <p>A 4 bedroom villa for rent in Meppadi, Wayanad, with a private pool, a full kitchen and a dining table for eight. It gives a large family, or a group of friends, a whole house to themselves instead of a row of hotel rooms.</p>
+          <p>A 4 bedroom villa for rent in Wayanad with a private pool, a full kitchen and a dining table for eight. It gives a large family, or a group of friends, a whole house to themselves instead of a row of hotel rooms.</p>
         </InShort>
 
         <section className="section band-mist">
