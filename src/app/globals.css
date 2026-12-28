@@ -588,3 +588,8 @@ body:has(.bk-inline) { --bar-h: 0px; }
 .vnote { margin: 40px 0 8px; padding: 18px 22px; background: var(--mist); border-radius: var(--radius); }
 .prose .vnote p { margin-top: 0; }
 .vnote__t { font-family: var(--font-serif), Georgia, serif; font-size: 22px; line-height: 1.3; color: var(--bark); }
+/* sitemap page */
+.smap{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:48px 40px;padding-bottom:var(--space)}
+.smap .small{margin:6px 0 10px}
+.smap li a{display:block;padding:9px 0;border-bottom:1px solid var(--line,rgba(0,0,0,.12))}
+.smap li a:hover{text-decoration:underline}

@@ -45,6 +45,7 @@ const pages: [string, number, string][] = [
   ['/eid-holiday-villa-wayanad/', 0.7, phase3],
   ['/onam-holiday-villa-wayanad/', 0.7, phase3],
   ['/pooja-holidays-villa-wayanad/', 0.7, phase3],
+  ['/sitemap/', 0.3, phase3],
 ];
 export default function sitemap(): MetadataRoute.Sitemap {
   return pages.map(([p, priority, d]) => ({ url: SITE_URL + p, lastModified: new Date(d), priority }));

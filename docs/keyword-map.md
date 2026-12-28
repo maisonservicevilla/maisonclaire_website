@@ -34,6 +34,7 @@ Matching ignores capitals, hyphens, plurals and the words "a/an/the" (search eng
 | `/eid-holiday-villa-wayanad/` | Eid holiday villa in Wayanad |
 | `/onam-holiday-villa-wayanad/` | Onam holiday villa in Wayanad |
 | `/pooja-holidays-villa-wayanad/` | Pooja holidays villa in Wayanad |
+| `/sitemap/` | none: list of all pages for visitors |
 | `/villa-for-12-guests-wayanad/` | villa for 10 or 12 people in Wayanad |
 | `/friends-trip-villa-wayanad/` | villa for a group of friends in Wayanad |
 | `/corporate-offsite-villa-wayanad/` | team outing villa in Wayanad |
